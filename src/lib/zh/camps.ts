@@ -83,6 +83,7 @@ export const AREA_ZH: Record<string, string> = {
   "Bang Rak": "Bang Rak",
   "Khlong Toei": "Khlong Toei",
   "Several branches": "多个分店",
+  Chatuchak: "乍都乍 (Chatuchak)",
 };
 
 export function areaZh(area: string): string {
@@ -277,6 +278,24 @@ export const CAMPS_ZH: Record<string, CampZh> = {
     highlights: ["🧱 每天乐高搭建", "🤖 使用马达和传感器的机器人", "💻 7岁及以上学习编程", "🔤 4岁孩子每天一个主题的搭建", "🕥 半日或含午餐的全日", "📍 曼谷四家分店"],
     branchLocations: {"K Village": "Sukhumvit 26，2楼", "Central Ladprao": "10楼", "The Crystal Ratchaphruek": "3楼", "Mega Bangna": "2楼，HomePro 附近"},
     sessions: b4kSessionsZh(),
+  },
+  "carroll-prep-christmas-overnight-camp": {
+    area: "Chatuchak",
+    description: "Carroll Prep 在 Chatuchak（乍都乍）Bon Marché Market Park 的校园内举办 Christmas Overnight Camp 圣诞过夜营，面向3至12岁的孩子，由学校自己的老师照看。营地于12月19日（周六）下午5点开始，先是欢迎和破冰游戏，接着做圣诞纸杯蛋糕、吃美式晚餐、看圣诞电影、围着篝火烤棉花糖，再做圣诞手工。只参加晚间活动的孩子晚上8点半接走。过夜的孩子继续玩手电筒捉人游戏、准备睡觉并听睡前故事，晚上10点熄灯，周日早上6点起床迎接圣诞老人的惊喜，6点半吃早餐，7点回家。",
+    worthKnowing: "有两种报名方式：只参加晚间活动1,990泰铢，或完整过夜2,590泰铢。另有两名孩子合计4,200泰铢的双人优惠，只有选过夜才更划算（两个晚间名额合计3,980泰铢）。过夜营周日早上7点就要接孩子，比较早。Carroll Prep 表示还会举办冬季营，公布日期和价格后我们会补上。请通过 Carroll Prep 网站上的营地页面报名。",
+    tagline: "12月19日（周六），3至12岁孩子在学校度过的圣诞之夜",
+    highlights: [
+      "🧁 做圣诞纸杯蛋糕和圣诞手工",
+      "🍔 美式晚餐，然后看圣诞电影",
+      "🔥 篝火烤棉花糖",
+      "🔦 过夜营有手电筒捉人游戏和睡前故事",
+      "🎅 周日早上有圣诞老人的惊喜和早餐",
+      "🌙 也可只参加晚间活动，晚上8点半接走",
+    ],
+    sessions: {
+      "carroll-christmas-overnight-2026": { programme: "Christmas Overnight Camp 圣诞过夜营", hours: "周六17:00至周日7:00", note: "在学校住一晚，含晚餐和早餐。双人优惠：两名孩子合计4,200泰铢。" },
+      "carroll-christmas-evening-2026": { programme: "Christmas Camp 圣诞营（仅晚间）", hours: "17:00至20:30", note: "参加全部晚间活动，含晚餐和篝火，晚上8点半接走。" },
+    },
   },
 };
 
