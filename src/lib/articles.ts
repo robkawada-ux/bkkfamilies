@@ -157,6 +157,31 @@ export const ARTICLES: Article[] = [
     ],
   },
   {
+    // Interactive page lives at src/app/(en)/blog/chinese-new-year-in-bangkok-with-kids/page.tsx
+    slug: "chinese-new-year-in-bangkok-with-kids",
+    title: "Chinese New Year 2027 in Bangkok with Kids: Family Guide",
+    category: "Activities",
+    date: "2026-12-06",
+    customPage: true,
+    featureFrom: "2027-01-10",
+    heroImage: "/images/articles/chinese-new-year-in-bangkok-with-kids/chinese-new-year-in-bangkok-2027-family-guide.jpg",
+    excerpt:
+      "Where to watch a lion dance, see the lights and eat street food in Bangkok with kids, rated by crowd level, what the traditions mean, and how to make red envelopes and lanterns at home.",
+    metaDescription:
+      "Chinese New Year 2027 in Bangkok with kids: 10 places for lion dances, lights and street food rated by crowd, what the traditions mean and how to make red envelopes and lanterns.",
+    keywords: [
+      "chinese new year bangkok",
+      "chinese new year 2027 bangkok",
+      "chinese new year bangkok with kids",
+      "yaowarat chinese new year",
+      "lion dance bangkok",
+      "chinese new year events bangkok",
+    ],
+    body: [
+      "Chinese New Year 2027 in Bangkok is Saturday 6 February, the start of the Year of the Goat. Our guide rates the places to watch a lion dance, see the lights and eat street food by crowd level, explains the traditions for children, and shows how to make red envelopes and paper lanterns at home. Only the Four Seasons Bangkok has announced its 2027 programme so far, so we label everything else with what ran in 2026 and update the guide as venues confirm.",
+    ],
+  },
+  {
     // Interactive page lives at src/app/(en)/blog/loy-krathong-in-bangkok-with-kids/page.tsx
     slug: "loy-krathong-in-bangkok-with-kids",
     title: "Loy Krathong 2026 in Bangkok with Kids: Where to Float",
