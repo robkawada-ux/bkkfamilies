@@ -29,11 +29,13 @@ export const CALENDAR_ZH: Record<string, CalendarZh> = {
     },
   },
   "st-andrews-international-school-bangkok": {
-    sourceLabel: "官方2026/27校历，Dusit / Sathorn / Sukhumvit 107",
+    sourceLabel: "官方2026/27校历，曼谷 St Andrews 国际学校 (STA71)",
     breakNotes: {
       "oct-2026|2026-10-12": "10月13日的拉玛九世国王纪念日 (King Rama IX Memorial Day) 落在假期之内。",
-      "winter-2026|2026-12-14": "比 Patana 早整整一周放假，也早一周返校。第二学期于1月5日开始。",
-      "spring-2027|2027-02-15": "在2月，而不是3月。比 Patana 早五周。2月19日补休万佛节 (Makha Bucha)，2月22日为教职工日 (staff day)。",
+      "winter-2026|2026-12-12": "第一学期于12月11日（周五）结束，第二学期于1月5日（周二）开始。",
+      "spring-2027|2027-02-15": "第二学期的半学期假，2月15日（周一）至2月19日（周五）。",
+      "songkran-2027|2027-04-03": "第二学期于4月2日（周五）结束，第三学期于4月19日（周一）开始。学校公布的宋干节假期为4月5日至16日。",
+      "summer-2027|2027-06-24": "第三学期于6月23日（周三）结束。2026/27校历中没有2027/28学年的开学日期。",
     },
   },
   "kings-college-international-school-bangkok": {
