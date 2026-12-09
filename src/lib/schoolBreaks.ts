@@ -242,7 +242,7 @@ export const BREAK_WINDOWS: BreakWindow[] = [
     coreStart: "2026-12-21",
     coreEnd: "2027-01-01",
     summary:
-      "The most staggered break of the year. St Andrews is out from 14 December, Patana not until 19 December. St Andrews returns 5 January, Shrewsbury not until 12 January. Nearly a month of rolling demand.",
+      "The most staggered break of the year. St Andrews is out from 12 December, Patana not until 19 December. St Andrews returns 5 January, Shrewsbury not until 12 January. Nearly a month of rolling demand.",
   },
   {
     id: "spring-2027",
@@ -271,7 +271,7 @@ export const BREAK_WINDOWS: BreakWindow[] = [
     start: "2027-06-23",
     end: "2027-08-20",
     summary:
-      "Finish dates spread across three weeks, from 22 June at St Andrews to 2 July at King's, and American calendar schools finish earlier still. Eight weeks of camp demand, and the only window where residential and overseas programmes are realistic.",
+      "Finish dates spread across three weeks, from 23 June at St Andrews to 2 July at King's, and American calendar schools finish earlier still. Eight weeks of camp demand, and the only window where residential and overseas programmes are realistic.",
   },
   {
     id: "other-2027",
