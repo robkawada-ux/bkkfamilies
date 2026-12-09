@@ -95,7 +95,7 @@ export const AREA_ZH: Record<string, string> = {
   "Watthana (Thong Lo)": "瓦他纳区（通罗 Thong Lo）",
   "Watthana (Ekkamai)": "瓦他纳区（Ekkamai）",
   "Watthana and Suan Luang": "瓦他纳区和 Suan Luang",
-  "Sathorn and Watthana": "沙吞和瓦他纳区（Sathorn、Watthana）",
+  "Watthana and Khlong Toei": "瓦他纳和空堤区（Watthana、Khlong Toei）",
   Nonthaburi: "暖武里（Nonthaburi）",
   "Nonthaburi (Pak Kret)": "暖武里（Pak Kret）",
   "Bang Na": "邦那（Bang Na）",

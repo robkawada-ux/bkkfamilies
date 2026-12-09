@@ -99,7 +99,7 @@ export const AREA_TH: Record<string, string> = {
   "Watthana (Thong Lo)": "วัฒนา (ทองหล่อ)",
   "Watthana (Ekkamai)": "วัฒนา (เอกมัย)",
   "Watthana and Suan Luang": "วัฒนาและสวนหลวง",
-  "Sathorn and Watthana": "สาทรและวัฒนา",
+  "Watthana and Khlong Toei": "วัฒนาและคลองเตย",
   Nonthaburi: "นนทบุรี",
   "Nonthaburi (Pak Kret)": "นนทบุรี (ปากเกร็ด)",
   "Bang Na": "บางนา",

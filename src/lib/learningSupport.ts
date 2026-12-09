@@ -621,8 +621,9 @@ export const PROVIDERS: Provider[] = [
     slug: "st-andrews-learning-support-services-centre",
     name: "St Andrews Learning Support Services Centre (STA-LSSC)",
     category: "School learning support",
-    area: "Sathorn and Watthana",
-    address: "St Andrews International School Bangkok campuses",
+    area: "Watthana and Khlong Toei",
+    address:
+      "Primary School: 9 Pridi Banomyong 20/1, Sukhumvit 71, Phra Khanong Nuea, Watthana. High School: 1020 Sukhumvit Road, Phra Khanong, Khlong Toei, Bangkok 10110",
     ages: "Primary and high school, enrolled students",
     languages: ["English"],
     delivery: ["In school"],
