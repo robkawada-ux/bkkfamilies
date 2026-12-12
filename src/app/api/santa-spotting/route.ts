@@ -64,6 +64,18 @@ export async function POST(req: Request) {
 
   const hasPin = Number.isFinite(lat) && Number.isFinite(lng) && lat !== 0 && lng !== 0;
   const date = when.slice(0, 10);
+  const parsed = new Date(`${when}:00+07:00`);
+  const whenText = Number.isNaN(parsed.getTime())
+    ? when
+    : parsed.toLocaleString("en-GB", {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+        hour: "numeric",
+        minute: "2-digit",
+        hour12: true,
+        timeZone: "Asia/Bangkok",
+      });
   const block = `  {
     id: "${Date.now().toString(36)}",
     place: ${JSON.stringify(place)},
@@ -74,7 +86,7 @@ export async function POST(req: Request) {
   },`;
 
   const html = `<p><b>New Santa spotting</b></p>
-<p><b>Place:</b> ${esc(place)}<br><b>When:</b> ${esc(when)}<br><b>By:</b> ${esc(by || "not given")}<br><b>Email:</b> ${esc(email || "not given")}<br><b>Pin:</b> ${hasPin ? `<a href="https://www.google.com/maps?q=${lat},${lng}">${lat.toFixed(5)}, ${lng.toFixed(5)}</a>` : "no location shared, look up the place"}</p>
+<p><b>Place:</b> ${esc(place)}<br><b>When:</b> ${esc(whenText)} (Bangkok time)<br><b>By:</b> ${esc(by || "not given")}<br><b>Email:</b> ${esc(email || "not given")}<br><b>Pin:</b> ${hasPin ? `<a href="https://www.google.com/maps?q=${lat},${lng}">${lat.toFixed(5)}, ${lng.toFixed(5)}</a>` : "no location shared, look up the place"}</p>
 <p><b>Note:</b> ${esc(note || "none")}</p>
 <p>${photoName ? `Photo attached as ${esc(photoName)}. Save it to public/images/santa-spottings/ if you approve.` : "No photo."}</p>
 <p>To approve, paste this into APPROVED_SIGHTINGS in src/lib/santaMap.ts:</p>

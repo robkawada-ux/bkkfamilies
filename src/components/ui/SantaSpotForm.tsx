@@ -4,6 +4,23 @@ import { useState } from "react";
 
 const MAX_EDGE = 1600;
 
+// Months are spelled out so nobody has to guess day/month order.
+const MONTHS = [
+  { label: "Dec", num: "12", year: 2026 },
+  { label: "Jan", num: "01", year: 2027 },
+];
+const DAYS = Array.from({ length: 31 }, (_, i) => String(i + 1));
+const TIMES = Array.from({ length: 29 }, (_, i) => {
+  const mins = 8 * 60 + i * 30; // 8:00 am to 10:00 pm
+  const h24 = Math.floor(mins / 60);
+  const m = mins % 60;
+  const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+  return {
+    value: `${String(h24).padStart(2, "0")}:${String(m).padStart(2, "0")}`,
+    label: `${h12}:${String(m).padStart(2, "0")} ${h24 < 12 ? "am" : "pm"}`,
+  };
+});
+
 async function shrink(file: File): Promise<Blob> {
   const bmp = await createImageBitmap(file);
   const scale = Math.min(1, MAX_EDGE / Math.max(bmp.width, bmp.height));
@@ -39,6 +56,13 @@ export default function SantaSpotForm() {
     try {
       const form = e.currentTarget;
       const fd = new FormData(form);
+      const month = MONTHS.find((x) => x.label === fd.get("m"));
+      if (!month) throw new Error("Please choose the month.");
+      const day = String(fd.get("d")).padStart(2, "0");
+      fd.set("when", `${month.year}-${month.num}-${day}T${fd.get("t")}`);
+      fd.delete("m");
+      fd.delete("d");
+      fd.delete("t");
       const photo = fd.get("photo");
       fd.delete("photo");
       if (photo instanceof File && photo.size > 0) {
@@ -85,10 +109,41 @@ export default function SantaSpotForm() {
         <input name="place" required maxLength={120} className={field} placeholder="e.g. EmQuartier, ground floor" />
       </label>
       <div className="grid gap-4 sm:grid-cols-2">
-        <label className="block text-sm font-semibold text-neutral-800">
-          Date and time *
-          <input name="when" type="datetime-local" required className={field} />
-        </label>
+        <fieldset className="block text-sm font-semibold text-neutral-800">
+          <legend>Date and time *</legend>
+          <div className="mt-1 grid grid-cols-3 gap-2">
+            <select name="m" required defaultValue="" aria-label="Month" className={`${field} mt-0`}>
+              <option value="" disabled>
+                Month
+              </option>
+              {MONTHS.map((x) => (
+                <option key={x.label} value={x.label}>
+                  {x.label}
+                </option>
+              ))}
+            </select>
+            <select name="d" required defaultValue="" aria-label="Day" className={`${field} mt-0`}>
+              <option value="" disabled>
+                Day
+              </option>
+              {DAYS.map((x) => (
+                <option key={x} value={x}>
+                  {x}
+                </option>
+              ))}
+            </select>
+            <select name="t" required defaultValue="" aria-label="Time" className={`${field} mt-0`}>
+              <option value="" disabled>
+                Time
+              </option>
+              {TIMES.map((x) => (
+                <option key={x.value} value={x.value}>
+                  {x.label}
+                </option>
+              ))}
+            </select>
+          </div>
+        </fieldset>
         <label className="block text-sm font-semibold text-neutral-800">
           Your first name (optional)
           <input name="by" maxLength={40} className={field} />
