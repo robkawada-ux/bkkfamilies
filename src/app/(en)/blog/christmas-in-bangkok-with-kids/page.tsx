@@ -386,7 +386,11 @@ export default function ChristmasGuidePage() {
             <Link href="/blog/where-to-meet-santa-in-bangkok" className="font-semibold text-[#c62f3a] underline">
               guide to where to meet Santa in Bangkok
             </Link>
-            , with school parties, private visits, workshops and Christmas Eve.
+            , with school parties, private visits, workshops and Christmas Eve, or find them on the{" "}
+            <Link href="/santa-map" className="font-semibold text-[#c62f3a] underline">
+              Santa spotted map
+            </Link>
+            .
           </p>
           <div className="grid gap-8 md:grid-cols-2">
             <div className="rounded-2xl bg-[#c62f3a] p-6 text-white shadow-sm">
