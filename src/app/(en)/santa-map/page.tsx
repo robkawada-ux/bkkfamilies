@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import { og } from "@/lib/seo";
 import PageHero from "@/components/ui/PageHero";
 import SantaSpotForm from "@/components/ui/SantaSpotForm";
-import { SANTA_PINS, APPROVED_SIGHTINGS } from "@/lib/santaMap";
+import { SANTA_PINS } from "@/lib/santaMap";
 
 const SantaMap = dynamic(() => import("@/components/ui/SantaMap"), {
   loading: () => <div className="h-[460px] w-full animate-pulse rounded-2xl bg-neutral-200 sm:h-[560px]" />,
@@ -12,7 +12,7 @@ const SantaMap = dynamic(() => import("@/components/ui/SantaMap"), {
 
 const TITLE = "Santa Spotted Map Bangkok 2026: Where to Meet Santa";
 const DESCRIPTION =
-  "A map of every Santa visit for Bangkok families in December 2026: malls, parties, workshops and Christmas dinners, plus Santa spottings sent in by other families.";
+  "A map of every Santa visit for Bangkok families in December 2026: malls, parties, workshops and Christmas dinners, plus Santa visits sent in by other families.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -28,8 +28,8 @@ const FAQ = [
     a: "Confirmed for 2026: One Bangkok (24 to 27 December, with 1,500 baht in receipts), Siam Paragon (24 and 25 December, gifts for everyone), and family parties such as BAMBI on 12 December and Bambini Villa's Santa's Merry Town from 24 to 27 December. The map shows each one with its date and how to join.",
   },
   {
-    q: "How do I add a Santa spotting to the map?",
-    a: "Fill in the form on this page with where and when you saw Santa. A photo is optional. We check each spotting before it appears, usually within a day or two.",
+    q: "How do I add a Santa visit to the map?",
+    a: "Fill in the form on this page with where and when you saw Santa. A photo is optional. We check each one before it appears on the map as a Santa visit, usually within a day or two.",
   },
   {
     q: "Why are some pins marked approximate?",
@@ -70,7 +70,7 @@ export default function SantaMapPage() {
       <PageHero
         eyebrow="Christmas 2026"
         title="Santa spotted map, Bangkok"
-        subtitle="Every Santa visit we know about, from free mall photos to private parties, plus Santa spottings from other Bangkok families."
+        subtitle="Every Santa visit we know about, from free mall photos to private parties, plus visits sent in by other Bangkok families."
         color="orange"
       />
 
@@ -105,32 +105,10 @@ export default function SantaMapPage() {
         </div>
       </section>
 
-      {APPROVED_SIGHTINGS.length > 0 && (
-        <section className="mx-auto max-w-6xl px-4 py-12">
-          <h2 className="font-heading text-2xl font-bold text-[#0f3b2e]">Spotted by families</h2>
-          <ul className="mt-4 grid gap-4 md:grid-cols-3">
-            {APPROVED_SIGHTINGS.map((s) => (
-              <li key={s.id} className="rounded-xl bg-white p-4 shadow-sm ring-1 ring-black/5">
-                {s.photo && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={s.photo} alt={s.photoAlt ?? "Santa spotted in Bangkok"} className="mb-3 w-full rounded-lg" loading="lazy" />
-                )}
-                <p className="font-bold text-[#0f3b2e]">{s.place}</p>
-                <p className="text-sm text-neutral-600">
-                  {s.date}
-                  {s.by ? ` · ${s.by}` : ""}
-                </p>
-                <p className="mt-1 text-sm text-neutral-700">{s.note}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
       <section id="add" className="mx-auto max-w-3xl px-4 py-12">
-        <h2 className="font-heading text-2xl font-bold text-[#0f3b2e]">Spotted Santa? Put him on the map</h2>
+        <h2 className="font-heading text-2xl font-bold text-[#0f3b2e]">Know a Santa visit we missed? Add it</h2>
         <p className="mb-5 mt-2 text-neutral-700">
-          Tell other families where Santa is, whether it was free, and how long the queue was. We check each spotting
+          Tell other families where Santa is, whether it was free, and how long the queue was. We check each one
           before it goes live.
         </p>
         <SantaSpotForm />
