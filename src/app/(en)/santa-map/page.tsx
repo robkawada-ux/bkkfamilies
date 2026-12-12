@@ -76,6 +76,17 @@ export default function SantaMapPage() {
 
       <section className="mx-auto max-w-6xl px-4 py-10">
         <SantaMap />
+        <div className="mt-5 flex flex-wrap items-center gap-3 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-black/5">
+          <p className="text-neutral-800">
+            <b>Spotted Santa somewhere?</b> Tell other Bangkok families where he is.
+          </p>
+          <a
+            href="#add"
+            className="rounded-full bg-[#c62f3a] px-5 py-2 font-bold text-white transition hover:bg-[#a82630]"
+          >
+            Add a Santa visit
+          </a>
+        </div>
         <p className="mt-4 text-sm text-neutral-700">
           Want the full details and prices? Read our{" "}
           <Link href="/blog/where-to-meet-santa-in-bangkok" className="font-semibold text-[#c62f3a] underline">
