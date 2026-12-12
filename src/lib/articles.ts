@@ -132,6 +132,74 @@ export const ARTICLES: Article[] = [
     ],
   },
   {
+    slug: "where-to-meet-santa-in-bangkok",
+    title: "Where to Meet Santa in Bangkok 2026: Santa Visits for Kids",
+    category: "Activities",
+    date: "2026-12-11",
+    excerpt:
+      "Every Santa visit we can confirm for Bangkok families this December, with dates, times, prices and how to book: school parties, playgroup sessions, workshops, malls and Christmas Eve.",
+    metaDescription:
+      "Where to meet Santa in Bangkok in December 2026: dates, times, prices and booking for family Santa visits, parties, workshops and mall photos, from 12 to 27 Dec.",
+    keywords: [
+      "where to meet santa in bangkok",
+      "meet santa bangkok 2026",
+      "santa bangkok for kids",
+      "santa claus bangkok",
+      "christmas events bangkok kids",
+      "santa photos bangkok",
+      "christmas party for kids bangkok",
+    ],
+    headings: [
+      { beforeParagraph: 1, text: "Santa visits this week and next" },
+      { beforeParagraph: 5, text: "Santa plus a workshop, play day or fair" },
+      { beforeParagraph: 8, text: "Santa at the malls and by the river" },
+      { beforeParagraph: 10, text: "Santa at Christmas dinner" },
+      { beforeParagraph: 11, text: "Tips for visiting Santa with little ones" },
+    ],
+    body: [
+      "Santa keeps a busy schedule in Bangkok, and the choice runs from a free mall photo to a private visit with a gift and a snack. This guide lists the family Santa visits we can confirm for the rest of December 2026, with dates, prices and how to book. It sits alongside our full [Christmas in Bangkok with kids guide](/blog/christmas-in-bangkok-with-kids), which covers Christmas dinners, lights and markets.",
+      "**BAMBI Christmas Party, Saturday 12 December.** The expat parents' community BAMBI holds its party from 10am to 1pm at Baantonkla Cafe on Soi Srinakarin 24. Santa photos, Christmas crafts, carol singing, a lucky draw, outdoor play, splash time in the pool and a light lunch are all included. Members pay 520 baht per adult (12 and over), non-members 650 baht, and children under 12 are free. Places are limited and booking is through BAMBI, so email events@bambiweb.org. Bring non-slip socks, swimwear and a spare change of clothes.",
+      "**Bumpsy Daisy, Sunday 13 December.** The last Santa Bill meet and greet is 9:30am to 11:30am at Bumpsy Daisy on Sukhumvit Soi 31. You book a 30-minute slot online for a private visit with photos, a chat, a wish list and a gift from Santa, with cookies and milk or hot chocolate for the kids and mulled wine for the grown-ups. Bookings are non-refundable but can be passed to a friend.",
+      "**Little Footsteps, Tuesday 22 December.** Santa Bill visits the Little Footsteps playgroup near Srinagarindra from 10am to 12pm. The Christmas Party Package is 800 baht for one child and two adults (extra adults 100 baht) and includes a Christmas snack box. Parents are asked to bring a small gift for their child. Spaces are limited, so message them on LINE (@fanyhou) or call 089 893 6988. One listing also mentions 15 December, so ask which dates are still open.",
+      "**The Londoner Brew Pub, Wednesday 16 December.** A quieter, pub-style Santa visit from 4pm to 6pm in Phatthanakan. Bookings are by phone only (02 022 8025) or in person, and availability was very low when we checked, so call early.",
+      "**Little Pea at theCommons Thonglor, Saturday 19 and Sunday 20 December.** A two-day winter event from 10am to 5pm with a Santa's Cottage for festive photos, a cocoa bar, a snowman and ornament workshop, a book swap, an art space and a holiday artisan market. There is a free holiday storytime at 2:30pm. Prices for the individual activities are not published, so check with Little Pea before you go. Registration was not required.",
+      "**Kensington Learning Space Christmas workshop, 14 to 23 December.** A half-day workshop in Taling Chan for ages 1.5 to 3 and 4 to 9, with Christmas cooking, nature crafts, sensory play and a surprise from Santa. It is 2,900 baht per session with snacks, or 7,800 baht for three sessions and 12,500 baht for five. Register on LINE (@KLearningSpace). It also works as a half-day holiday option: see our [holiday camps](/camps) for longer ones.",
+      "**Bambini Villa, Santa's Merry Town, Thursday 24 to Sunday 27 December.** Bambini Villa Sukhumvit 26 turns into a mini Christmas town from 10am to 6pm, with Santa's house, live shows, a paint shop, a bakery and a craft cottage. It is walk-in only, with no pre-booking, and ticket prices had not been announced when we checked.",
+      "For a free Santa photo, the big malls are your best bet. Our Christmas guide lists Santa on weekend afternoons at CentralWorld (around 3pm to 5pm) and at Siam Paragon (around 2pm to 4pm), plus extra appearances on 24 and 25 December. Weekend queues can be long, so go early and check the mall's Facebook page the morning you go, because times change.",
+      "One Bangkok on Wireless Road runs Santa photos from 25 to 28 December, and Asiatique The Riverfront has an early-evening Santa slot (about 5pm to 7pm), which suits children who nap through the afternoon. Add a Ferris wheel ride and dinner and you have a whole outing.",
+      "Many hotels send Santa to the table on Christmas Eve and Christmas Day, some with gifts for the children. Prices, kids' rates and which hotels are best for toddlers are all in our [Christmas dinners and brunches list](/blog/christmas-in-bangkok-with-kids#santa). For a gentler first Santa, a Christmas dinner visit is often easier than a mall queue.",
+      "Book the small, ticketed visits as early as you can, because several of these have limited places. Pick a morning slot for toddlers, and keep the visit short: ten minutes with Santa and a photo is plenty for under-threes. If your child is nervous, let them watch other children first, and have a back-up photo spot, such as a big tree, ready. For more things to do between visits, browse our [activities directory](/activities) and [playgroups](/playgroups), and plan the week after with our [New Year's Eve guide](/blog/new-years-eve-in-bangkok-with-kids).",
+      "Santa visits from 28 November, including the Bangkok Prep Winter Fair and The Athenee Hotel tree lighting, have already passed, so we have left them out. Event details come from the organisers' own listings, gathered with the help of the [BKK Kids Santa roundup](https://www.bkkkids.com/blog/where-to-meet-santa-in-bangkok). Times and prices change, so confirm with the organiser before you go.",
+    ],
+    faq: [
+      {
+        question: "Where can I meet Santa in Bangkok?",
+        answer:
+          "In December 2026 you can meet Santa at community parties such as the BAMBI Christmas Party (12 December), private visits like Bumpsy Daisy (13 December) and Little Footsteps (22 December), play-day events like Little Pea at theCommons Thonglor (19 and 20 December), Bambini Villa's Santa's Merry Town (24 to 27 December), and at big malls including CentralWorld and Siam Paragon.",
+      },
+      {
+        question: "Is it free to see Santa in Bangkok?",
+        answer:
+          "Mall Santa photos are usually free, with weekend queues. Parties, private visits and workshops are paid, from about 520 to 800 baht per adult or family package, and some events charge nothing for children. See the list above for each price.",
+      },
+      {
+        question: "Do I need to book to meet Santa in Bangkok?",
+        answer:
+          "For most private visits and parties, yes: BAMBI, Bumpsy Daisy, Little Footsteps, Kensington Learning Space and The Londoner all need a booking. Bambini Villa's Merry Town (24 to 27 December) is walk-in only, and mall Santas do not need a booking.",
+      },
+      {
+        question: "What is the best Santa visit for toddlers?",
+        answer:
+          "A short morning visit in a small group is easiest for toddlers, such as a private Santa slot or a playgroup party. Weekend mall queues can be long and noisy for little ones.",
+      },
+      {
+        question: "Where can I meet Santa on Christmas Eve in Bangkok?",
+        answer:
+          "Bambini Villa Sukhumvit 26 is open from 10am to 6pm on 24 December, and many hotels send Santa to Christmas Eve dinners and Christmas Day brunches. See our Christmas in Bangkok with kids guide for the full list with prices.",
+      },
+    ],
+  },
+  {
     // Interactive page lives at src/app/blog/christmas-in-bangkok-with-kids/page.tsx
     slug: "christmas-in-bangkok-with-kids",
     title: "Christmas in Bangkok 2026 with Kids: Dinners, Santa and Lights",

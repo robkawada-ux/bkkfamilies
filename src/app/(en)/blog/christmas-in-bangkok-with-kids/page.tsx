@@ -381,6 +381,13 @@ export default function ChristmasGuidePage() {
             title="Where to meet Santa in Bangkok"
             intro="Santa keeps a busy Bangkok schedule, and almost all of it is free. Here's where he turned up last year. Mall times move, and some malls use a stand-in when the main man is booked, so check the mall's Facebook page the morning you go."
           />
+          <p className="mb-6 rounded-xl bg-white px-5 py-4 text-sm text-neutral-700 shadow-sm ring-1 ring-black/5">
+            <b>Dates, prices and booking for December 2026:</b> see our full{" "}
+            <Link href="/blog/where-to-meet-santa-in-bangkok" className="font-semibold text-[#c62f3a] underline">
+              guide to where to meet Santa in Bangkok
+            </Link>
+            , with school parties, private visits, workshops and Christmas Eve.
+          </p>
           <div className="grid gap-8 md:grid-cols-2">
             <div className="rounded-2xl bg-[#c62f3a] p-6 text-white shadow-sm">
               <p className="text-xs font-bold uppercase tracking-widest text-white/70">At the malls and markets</p>
