@@ -50,9 +50,9 @@ export const SANTA_PINS: SantaPin[] = [
     lng: 100.544,
     approx: false,
     status: "confirmed",
-    when: "24 to 27 Dec",
+    when: "24 to 27 Dec, sessions at 12:30pm, 3pm and 5:30pm",
     details:
-      "G Floor Parade, near TISSOT. Show shopping or dining receipts totalling 1,500 baht or more (up to two can be combined), or redeem 3 points in the One Bangkok app. Confirmed by One Bangkok Contact Center.",
+      "G Floor Parade, near TISSOT. Three photo sessions a day, at 12:30pm, 3pm and 5:30pm. Show shopping or dining receipts totalling 1,500 baht or more (up to two can be combined), or redeem 3 points in the One Bangkok app. Confirmed by One Bangkok Contact Center.",
     link: "/blog/where-to-meet-santa-in-bangkok",
     linkLabel: "Our Santa guide",
   },

@@ -526,7 +526,7 @@ export const EVENTS: FinderItem[] = [
     flags: ["free"],
     free: true,
     badges: [{ text: "Santa 24 to 27 Dec, ฿1,500 receipts", tone: "santa" }, { text: "MRT Lumphini", tone: "plain" }],
-    blurb: "A 52-day storybook Christmas with Santa, his reindeer, a snowman and a gingerbread family, plus parades, concerts and a Christmas market. \"A Moment with Santa\" runs 24 to 27 December on the G Floor Parade, near TISSOT: show shopping or dining receipts totalling ฿1,500 or more (two receipts can be combined), or redeem 3 points in the One Bangkok app.",
+    blurb: "A 52-day storybook Christmas with Santa, his reindeer, a snowman and a gingerbread family, plus parades, concerts and a Christmas market. \"A Moment with Santa\" runs 24 to 27 December on the G Floor Parade, near TISSOT, in three sessions a day at 12:30pm, 3pm and 5:30pm: show shopping or dining receipts totalling ฿1,500 or more (two receipts can be combined), or redeem 3 points in the One Bangkok app.",
     link: "https://www.onebangkok.com/en/whats-happening/onederous-christmas-2025--the-onedertale-christmas",
     start: `${Y}-11-14`, end: `${Y + 1}-01-04`,
   },
