@@ -41,6 +41,9 @@ export const STATUS_LABEL: Record<SantaPinStatus, string> = {
   lastyear: "Ran last year, 2026 to be confirmed",
 };
 
+// Rule (Rob, 13 Dec 2026): a pin goes on the map only when we have a street
+// address or coordinates from a named source. Everything else is listed under
+// the map in UNMAPPED_EVENTS with no pin, until the address is confirmed.
 export const SANTA_PINS: SantaPin[] = [
   {
     id: "one-bangkok",
@@ -66,134 +69,71 @@ export const SANTA_PINS: SantaPin[] = [
     details: "Santa gives gifts to everyone, confirmed by Siam Paragon. The celebration runs 6 Nov to 10 Jan.",
   },
   {
-    id: "centralworld",
-    name: "CentralWorld Christmas Village",
-    area: "Ratchaprasong",
-    lat: 13.7466,
-    lng: 100.5392,
+    // Address and coordinates are from the hotel's own location page
+    // (2 Wireless Rd, Lumpini, Pathumwan 10330). The Santa visit is from
+    // BK Magazine's 2026 Christmas list and the BKK Kids Santa roundup.
+    id: "movenpick-bdms",
+    name: "Mövenpick BDMS Wellness Resort: Christmas Eve dinner",
+    area: "Wireless Road",
+    lat: 13.747718,
+    lng: 100.547316,
     approx: false,
     status: "check",
-    when: "Weekend afternoons and 24 to 25 Dec",
-    details: "Santa listed on weekend afternoons, around 3pm to 5pm, plus 24 and 25 December. We have asked CentralWorld to confirm.",
-  },
-  {
-    id: "asiatique",
-    name: "Asiatique The Riverfront",
-    area: "Charoen Krung",
-    lat: 13.7046,
-    lng: 100.5035,
-    approx: false,
-    status: "check",
-    when: "December evenings, about 5pm to 7pm",
-    details: "An early-evening Santa slot that suits children who nap in the afternoon. We have asked Asiatique to confirm.",
-  },
-  {
-    id: "bambi",
-    name: "BAMBI Christmas Party",
-    area: "Soi Srinakarin 24",
-    lat: 13.7115,
-    lng: 100.6405,
-    approx: true,
-    status: "confirmed",
-    when: "Sat 12 Dec, 10am to 1pm",
+    when: "Thu 24 Dec, dinner at Nourish",
     details:
-      "At Baantonkla Cafe. Santa photos, crafts, carols, pool play and a light lunch. Members 520 baht, non-members 650 baht per adult (12 and over), under 12s free. Register through BAMBI.",
+      "Christmas Eve dinner at Nourish with a special visit from Santa, as listed by BK Magazine and the BKK Kids Santa roundup. We have not confirmed it with the hotel, so ask about price and booking.",
   },
+];
+
+/**
+ * Santa events with no confirmed street address yet. They show as a list under
+ * the map, with no pin. Details come from the organisers' own listings; where
+ * another source disagrees, the note says so. Past events are left out.
+ */
+export interface UnmappedEvent {
+  id: string;
+  name: string;
+  when: string;
+  where: string;
+  details: string;
+}
+
+export const UNMAPPED_EVENTS: UnmappedEvent[] = [
   {
-    id: "bumpsy-daisy",
-    name: "Bumpsy Daisy: Santa Bill meet and greet",
-    area: "Sukhumvit Soi 31",
-    lat: 13.7345,
-    lng: 100.5705,
-    approx: true,
-    status: "confirmed",
-    when: "Sun 13 Dec, 9:30am to 11:30am",
-    details: "Private 30-minute slots with Santa Bill, booked online. Bookings are non-refundable but can be passed to a friend.",
-  },
-  {
-    id: "londoner",
-    name: "The Londoner Brew Pub: Santa Is Coming",
-    area: "Phatthanakan Road",
-    lat: 13.7245,
-    lng: 100.6345,
-    approx: true,
-    status: "confirmed",
-    when: "Wed 16 Dec, 4pm to 6pm",
-    details: "Book by phone on 02 022 8025 or in person. Availability was very low when we checked.",
+    id: "kensington",
+    name: "Kensington Learning Space Christmas workshop",
+    when: "14 to 23 Dec, half-day sessions",
+    where: "Taling Chan (no street address found)",
+    details: "Ages 1.5 to 3 and 4 to 9, with a surprise from Santa. 2,900 baht per session. Register on LINE @KLearningSpace.",
   },
   {
     id: "little-footsteps",
     name: "Little Footsteps: Meet Santa Bill",
-    area: "Srinagarindra 62, Prawet",
-    lat: 13.6985,
-    lng: 100.6885,
-    approx: true,
-    status: "confirmed",
-    when: "Tue 22 Dec, 10am to 12pm",
-    details: "Christmas Party Package 800 baht for one child and two adults, with a snack box. Spaces are limited. Ask whether 15 December is still open.",
+    when: "Tue 22 Dec, 10am to 12pm (BKK Kids also lists 15 Dec)",
+    where: "Near Srinagarindra (no street address found)",
+    details: "Christmas Party Package 800 baht for one child and two adults, with a snack box. Spaces are limited. Message them on LINE @fanyhou or call 089 893 6988, and ask which dates are still open.",
+  },
+  {
+    id: "londoner",
+    name: "The Londoner Brew Pub: Santa Is Coming",
+    when: "Wed 16 Dec, 4pm to 6pm (BK Magazine lists a Santa event there on 6 Dec, so confirm the date)",
+    where: "1178 Pattanakarn Road, Suan Luang 10250 (from TableAgent, which does not say when it was last updated)",
+    details: "Book by phone on 02 022 8025 or in person. Availability was very low when we checked.",
   },
   {
     id: "little-pea",
     name: "Little Pea: Wild Winter Rumpus",
-    area: "theCommons Thonglor",
-    lat: 13.7316,
-    lng: 100.5842,
-    approx: true,
-    status: "confirmed",
     when: "Sat 19 and Sun 20 Dec, 10am to 5pm",
+    where: "theCommons Thonglor, 335 Sukhumvit Rd, Thong Lo 17 Alley, Khlong Toei Nuea 10110 (from theCommons' own site)",
     details: "Santa's Cottage photos, cocoa bar, ornament workshop, artisan market and a free storytime at 2:30pm.",
-  },
-  {
-    id: "kensington",
-    name: "Kensington Learning Space Christmas workshop",
-    area: "Taling Chan",
-    lat: 13.7755,
-    lng: 100.433,
-    approx: true,
-    status: "confirmed",
-    when: "14 to 23 Dec, half-day sessions",
-    details: "Ages 1.5 to 3 and 4 to 9, with a surprise from Santa. 2,900 baht per session. Register on LINE @KLearningSpace.",
   },
   {
     id: "bambini-villa",
     name: "Bambini Villa: Santa's Merry Town",
-    area: "Sukhumvit 26",
-    lat: 13.7242,
-    lng: 100.5655,
-    approx: true,
-    status: "confirmed",
-    when: "24 to 27 Dec, 10am to 6pm",
-    details: "Santa's house, live shows, a paint shop, bakery and craft cottage. Walk-in only, no pre-booking.",
+    when: "Thu 24 to Sun 27 Dec, 10am to 6pm",
+    where: "Bambini Villa Sukhumvit 26 (the venue is listed at 18 Attha Kawi 1 Alley, Khlong Tan, by The Beat, for a different event, so confirm where this one is held)",
+    details: "Santa's house, live shows, a paint shop, bakery and craft cottage. Walk-in only, no pre-booking, and ticket prices were not announced when we checked.",
   },
-  // Santa at Christmas dinner. These ran last year, so 2026 menus and Santa
-  // visits are to be confirmed. Prices are in the Christmas guide.
-  ...(
-    [
-      ["intercontinental", "InterContinental Bangkok", "Ploenchit", 13.7442, 100.5434, "Christmas Eve dinner with Santa"],
-      ["sukhothai", "The Sukhothai Bangkok", "Sathorn", 13.7226, 100.5478, "Santa and Santarina hand out gifts at Christmas Eve dinner"],
-      ["anantara-siam", "Anantara Siam Bangkok", "Ratchadamri", 13.7449, 100.5395, "Grand Siam Christmas Brunch with Santa"],
-      ["chatrium", "Chatrium Riverside Bangkok", "Charoen Krung", 13.6937, 100.5115, "Christmas Eve feast on the river barge with Santa"],
-      ["marriott-marquis", "Bangkok Marriott Marquis Queen's Park", "Sukhumvit 22", 13.729, 100.5695, "Goji Christmas buffets with a Santa visit"],
-      ["rosewood", "Rosewood Bangkok", "Ploenchit", 13.7436, 100.5478, "Christmas Eve with Santa and a cookie workshop"],
-      ["shangri-la", "Shangri-La Bangkok", "Riverside", 13.7219, 100.5139, "NEXT2 Cafe Christmas Eve buffet"],
-      ["millennium-hilton", "Millennium Hilton Bangkok", "Riverside", 13.724, 100.5109, "Riverside Christmas Eve buffet"],
-      ["the-mesh", "The Mesh", "Sukhumvit", 13.7295, 100.5688, "Christmas Day lunch with a kids' corner and Santa lucky draw"],
-    ] as const
-  ).map(
-    ([id, name, area, lat, lng, what]): SantaPin => ({
-      id,
-      name,
-      area,
-      lat,
-      lng,
-      approx: true,
-      status: "lastyear",
-      when: "Christmas Eve and Christmas Day dinners",
-      details: `${what}. This ran last year, so check the 2026 date, price and Santa visit with the hotel.`,
-      link: "/blog/christmas-in-bangkok-with-kids#dinners",
-      linkLabel: "Christmas dinners and prices",
-    })
-  ),
 ];
 
 /** Family spottings Rob has approved. Newest first. */

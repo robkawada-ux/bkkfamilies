@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import "leaflet/dist/leaflet.css";
 import {
   SANTA_PINS,
+  UNMAPPED_EVENTS,
   APPROVED_SIGHTINGS,
   STATUS_LABEL,
   MAP_CENTER,
@@ -140,6 +141,7 @@ export default function SantaMap() {
 
   return (
     <div>
+      {SANTA_PINS.some((p) => p.status === "lastyear") && (
       <div className="mb-3 flex flex-wrap gap-2" role="group" aria-label="Filter the map">
         {FILTERS.map((f) => (
           <button
@@ -155,6 +157,7 @@ export default function SantaMap() {
           </button>
         ))}
       </div>
+      )}
       <div
         ref={el}
         className="h-[460px] w-full overflow-hidden rounded-2xl ring-1 ring-black/10 sm:h-[560px]"
@@ -162,13 +165,34 @@ export default function SantaMap() {
         aria-label="Map of Santa visits and spottings in Bangkok"
       />
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm text-neutral-700">
-        {(["confirmed", "check", "lastyear"] as const).map((k) => (
+        {(["confirmed", "check", "lastyear"] as const)
+          .filter((k) => SANTA_PINS.some((p) => p.status === k))
+          .map((k) => (
           <li key={k} className="flex items-center gap-2">
             <span className="inline-block h-3 w-3 rounded-full" style={{ background: COLOUR[k] }} />
             {STATUS_LABEL[k]}
           </li>
         ))}
       </ul>
+
+      {UNMAPPED_EVENTS.length > 0 && (
+        <div className="mt-6 rounded-2xl bg-white p-5 ring-1 ring-black/10">
+          <h2 className="font-heading text-lg font-bold text-neutral-900">Also happening, not on the map yet</h2>
+          <p className="mt-1 text-sm text-neutral-600">
+            We only pin a visit once we have a confirmed address. These are listed by the organisers, so check the details with them before you go.
+          </p>
+          <ul className="mt-4 space-y-4">
+            {UNMAPPED_EVENTS.map((e) => (
+              <li key={e.id} className="text-sm text-neutral-700">
+                <p className="font-semibold text-neutral-900">{e.name}</p>
+                <p><b>{e.when}</b></p>
+                <p>{e.where}</p>
+                <p className="mt-0.5">{e.details}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </div>
   );
 }
