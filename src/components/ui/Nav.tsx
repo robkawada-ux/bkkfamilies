@@ -96,6 +96,16 @@ export default function Nav({ zhTwins, thTwins }: { zhTwins?: string[]; thTwins?
             中文
           </Link>
         )}
+        <Link
+          href="/search"
+          aria-label="Search the site"
+          className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-purple-dark text-purple-dark hover:bg-purple-dark hover:text-white"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.75" strokeLinecap="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-4-4" />
+          </svg>
+        </Link>
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}
