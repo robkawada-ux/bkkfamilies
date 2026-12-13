@@ -135,8 +135,6 @@ export default function ChristmasGuidePage() {
   const days = daysUntil(`${CHRISTMAS_YEAR}-12-25`);
   const countdown =
     days > 1 ? `${days} sleeps until Christmas` : days === 1 ? "1 sleep until Christmas" : days === 0 ? "Merry Christmas!" : "See you next Christmas";
-  const santaEvents = EVENTS.filter((e) => e.facets.type?.includes("santa"));
-  const santaDinners = DINNERS.filter((d) => d.flags?.includes("santa"));
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -379,48 +377,18 @@ export default function ChristmasGuidePage() {
             id="santa-h"
             eyebrow="Ho ho ho"
             title="Where to meet Santa in Bangkok"
-            intro="Santa keeps a busy Bangkok schedule, and almost all of it is free. Here's where he turned up last year. Mall times move, and some malls use a stand-in when the main man is booked, so check the mall's Facebook page the morning you go."
+            intro="Santa is at malls, parties, workshops and hotel dinners all over the city this December. We keep one guide with a map of every visit, with dates, times, prices and how to book."
           />
-          <p className="mb-6 rounded-xl bg-white px-5 py-4 text-sm text-neutral-700 shadow-sm ring-1 ring-black/5">
-            <b>Dates, prices and booking for December 2026:</b> see our full{" "}
-            <Link href="/blog/where-to-meet-santa-in-bangkok" className="font-semibold text-[#c62f3a] underline">
-              guide to where to meet Santa in Bangkok
+          <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-[#c62f3a] p-6 text-white shadow-sm">
+            <p className="max-w-xl font-semibold">
+              One Bangkok, Siam Paragon, family parties and Christmas Eve dinners, all on one map.
+            </p>
+            <Link
+              href="/blog/where-to-meet-santa-in-bangkok"
+              className="rounded-full bg-white px-6 py-2.5 font-bold text-[#c62f3a] transition hover:bg-[#fdf8ef]"
+            >
+              See the Santa map
             </Link>
-            , with school parties, private visits, workshops and Christmas Eve, or find them on the{" "}
-            <Link href="/santa-map" className="font-semibold text-[#c62f3a] underline">
-              Santa spotted map
-            </Link>
-            .
-          </p>
-          <div className="grid gap-8 md:grid-cols-2">
-            <div className="rounded-2xl bg-[#c62f3a] p-6 text-white shadow-sm">
-              <p className="text-xs font-bold uppercase tracking-widest text-white/70">At the malls and markets</p>
-              <ul className="mt-3 divide-y divide-white/20">
-                {santaEvents.map((e) => (
-                  <li key={e.name} className="py-2.5">
-                    <p className="font-bold">{e.venue.split(",")[0]}</p>
-                    <p className="text-sm text-white/85">
-                      {e.badges?.find((b) => b.tone === "santa")?.text ?? e.when}
-                    </p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/5">
-              <p className="text-xs font-bold uppercase tracking-widest text-[#c62f3a]">At Christmas dinner</p>
-              <ul className="mt-3 divide-y divide-black/10">
-                {santaDinners.map((d) => (
-                  <li key={d.name} className="py-2.5">
-                    <p className="font-bold text-[#0f3b2e]">{d.venue.split(",")[0]}</p>
-                    <p className="text-sm text-neutral-600">{d.name}</p>
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-4 rounded-lg bg-[#fdf8ef] px-4 py-3 text-sm text-neutral-700">
-                <b>Toddler with a short fuse?</b> The weekend queues at the big malls can be long. The bazaars, Asiatique&rsquo;s evening slot and a
-                Santa-at-dinner hotel are far gentler.
-              </p>
-            </div>
           </div>
         </section>
       </div>

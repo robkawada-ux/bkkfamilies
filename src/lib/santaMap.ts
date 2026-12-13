@@ -53,8 +53,6 @@ export const SANTA_PINS: SantaPin[] = [
     when: "24 to 27 Dec, sessions at 12:30pm, 3pm and 5:30pm",
     details:
       "G Floor Parade, near TISSOT. Three photo sessions a day, at 12:30pm, 3pm and 5:30pm. Show shopping or dining receipts totalling 1,500 baht or more (up to two can be combined), or redeem 3 points in the One Bangkok app. Confirmed by One Bangkok Contact Center.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Our Santa guide",
   },
   {
     id: "siam-paragon",
@@ -66,8 +64,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "confirmed",
     when: "24 and 25 Dec",
     details: "Santa gives gifts to everyone, confirmed by Siam Paragon. The celebration runs 6 Nov to 10 Jan.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Our Santa guide",
   },
   {
     id: "centralworld",
@@ -79,8 +75,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "check",
     when: "Weekend afternoons and 24 to 25 Dec",
     details: "Santa listed on weekend afternoons, around 3pm to 5pm, plus 24 and 25 December. We have asked CentralWorld to confirm.",
-    link: "/blog/christmas-in-bangkok-with-kids#santa",
-    linkLabel: "Christmas guide",
   },
   {
     id: "asiatique",
@@ -92,8 +86,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "check",
     when: "December evenings, about 5pm to 7pm",
     details: "An early-evening Santa slot that suits children who nap in the afternoon. We have asked Asiatique to confirm.",
-    link: "/blog/christmas-in-bangkok-with-kids#santa",
-    linkLabel: "Christmas guide",
   },
   {
     id: "bambi",
@@ -106,8 +98,6 @@ export const SANTA_PINS: SantaPin[] = [
     when: "Sat 12 Dec, 10am to 1pm",
     details:
       "At Baantonkla Cafe. Santa photos, crafts, carols, pool play and a light lunch. Members 520 baht, non-members 650 baht per adult (12 and over), under 12s free. Register through BAMBI.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Details and booking",
   },
   {
     id: "bumpsy-daisy",
@@ -119,8 +109,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "confirmed",
     when: "Sun 13 Dec, 9:30am to 11:30am",
     details: "Private 30-minute slots with Santa Bill, booked online. Bookings are non-refundable but can be passed to a friend.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Details and booking",
   },
   {
     id: "londoner",
@@ -132,8 +120,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "confirmed",
     when: "Wed 16 Dec, 4pm to 6pm",
     details: "Book by phone on 02 022 8025 or in person. Availability was very low when we checked.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Details and booking",
   },
   {
     id: "little-footsteps",
@@ -145,8 +131,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "confirmed",
     when: "Tue 22 Dec, 10am to 12pm",
     details: "Christmas Party Package 800 baht for one child and two adults, with a snack box. Spaces are limited. Ask whether 15 December is still open.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Details and booking",
   },
   {
     id: "little-pea",
@@ -158,8 +142,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "confirmed",
     when: "Sat 19 and Sun 20 Dec, 10am to 5pm",
     details: "Santa's Cottage photos, cocoa bar, ornament workshop, artisan market and a free storytime at 2:30pm.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Details",
   },
   {
     id: "kensington",
@@ -171,8 +153,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "confirmed",
     when: "14 to 23 Dec, half-day sessions",
     details: "Ages 1.5 to 3 and 4 to 9, with a surprise from Santa. 2,900 baht per session. Register on LINE @KLearningSpace.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Details and booking",
   },
   {
     id: "bambini-villa",
@@ -184,8 +164,6 @@ export const SANTA_PINS: SantaPin[] = [
     status: "confirmed",
     when: "24 to 27 Dec, 10am to 6pm",
     details: "Santa's house, live shows, a paint shop, bakery and craft cottage. Walk-in only, no pre-booking.",
-    link: "/blog/where-to-meet-santa-in-bangkok",
-    linkLabel: "Details",
   },
   // Santa at Christmas dinner. These ran last year, so 2026 menus and Santa
   // visits are to be confirmed. Prices are in the Christmas guide.
