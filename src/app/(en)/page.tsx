@@ -5,6 +5,7 @@ import StatCard from "@/components/ui/StatCard";
 import ArticleCard from "@/components/ui/ArticleCard";
 import { listedArticles, isFeatured } from "@/lib/articles";
 import { daysUntil, inWindow } from "@/lib/festive";
+import HideAfter from "@/components/ui/HideAfter";
 import {
   CHRISTMAS_PATH,
   CHRISTMAS_YEAR,
@@ -34,6 +35,8 @@ export const metadata: Metadata = {
 const THANKS_PATH = "/blog/thanksgiving-dinner-bangkok";
 const THANKS_FROM = "2026-10-30";
 const THANKS_UNTIL = "2026-11-26";
+// The Christmas box comes down at 3 PM Bangkok time on Christmas Day (Rob, 20 Dec 2026).
+const XMAS_BOX_OFF = "2026-12-25T15:00:00+07:00";
 const THANKS_DAY = "2026-11-26";
 
 // Tells search engines the site's name and who publishes it, and ties the
@@ -78,7 +81,8 @@ export default function HomePage() {
   const loySleeps = daysUntil(LOY_DAY);
   const thanksgiving = false && inWindow(THANKS_FROM, THANKS_UNTIL);
   const thanksSleeps = daysUntil(THANKS_DAY);
-  const christmas = !loy && !thanksgiving && inWindow(XMAS_FROM, XMAS_UNTIL);
+  const christmas =
+    !loy && !thanksgiving && inWindow(XMAS_FROM, XMAS_UNTIL) && Date.now() < Date.parse(XMAS_BOX_OFF);
   // Both boxes run together now: NYE shows alongside Christmas (Rob, 24 Nov 2026).
   const newYear = !loy && !thanksgiving && inWindow(XMAS_FROM, NYE_UNTIL);
   const seasonal = loy || thanksgiving || christmas || newYear;
@@ -216,6 +220,7 @@ export default function HomePage() {
           {(christmas || newYear) && (
             <div className="flex flex-col gap-4">
               {christmas && (
+                <HideAfter at={XMAS_BOX_OFF}>
                 <Link
                   href={CHRISTMAS_PATH}
                   className="group relative block overflow-hidden rounded-2xl bg-[#0f3b2e] p-4 text-white shadow-2xl ring-1 ring-black/10 transition hover:-translate-y-1"
@@ -236,6 +241,7 @@ export default function HomePage() {
                     </span>
                   </div>
                 </Link>
+                </HideAfter>
               )}
 
               {newYear && (
