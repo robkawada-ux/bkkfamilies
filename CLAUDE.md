@@ -66,7 +66,9 @@ Rebuild of bkkfamilies.com (site for the Bangkok Expat Families community) from 
 
 ## Do not contact (check before ANY outreach email, draft, newsletter or listing check)
 These people asked not to be emailed. Never email, draft to, or add them to any list unless they write to us first; replying to a message they send is fine. The full list lives in the project doc `claude/do-not-contact.md`.
-- Kids Kingdom International Kindergarten, Sukhumvit 47: Lily Narula (Director), lily@kidskingdom.ac.th and info@kidskingdom.ac.th. Asked 12 Nov 2026. Newsletter contacts sheet row set to Unsubscribed. Her free playgroup and school listings stay up. Other Kids Kingdom branches (Ruamrudee, Sukhumvit 26) have their own contacts and are not covered.
+- Kids Kingdom International Kindergarten, Sukhumvit 47: Lily Narula (Director), lily@kidskingdom.ac.th and info@kidskingdom.ac.th. Asked 12 Nov 2026. Newsletter contacts sheet row set to Unsubscribed. Her free playgroup and school listings stay up.
+- Kids Kingdom Sukhumvit 26 and any other branch on @kidskingdom.ac.th: Rob, 14 Dec 2026, no outreach because Sukhumvit 47 asked not to be contacted. Replying if they write first is fine. Free listings stay up.
+- EXCEPTION, OK to contact: Kids Kingdom Ruamrudee (Dr. Lek, kidskingdomruamrudee@gmail.com), Rob 14 Dec 2026 ("keep ruamrudee"). Never cc any @kidskingdom.ac.th address when writing to her.
 
 ## Tools
 - Link-checker script at `scripts/linkcheck.sh` for external school website URLs. Run with `bash ~/Projects/bkkfamilies/scripts/linkcheck.sh`. Default parallelism of 12 causes timeout false positives — use 4 instead.
