@@ -114,6 +114,13 @@ export const UNMAPPED_EVENTS: UnmappedEvent[] = [
     details: "Christmas Party Package 800 baht for one child and two adults, with a snack box. Spaces are limited. Message them on LINE @fanyhou or call 089 893 6988, and ask which dates are still open.",
   },
   {
+    id: "bumpsy-daisy",
+    name: "Bumpsy Daisy: Santa Bill meet and greet",
+    when: "Mon 21 Dec, 2:30pm to 4:30pm",
+    where: "Bravo BKK Mall, 4th floor, Petchburi Road (their new home, confirmed by Bumpsy Daisy; the old Sukhumvit 31 address is out of date)",
+    details: "Private 30-minute slots, with only six families per slot so there is time to talk with Santa and take photos. Book online at bumpsydaisy.com/meet-santa-bill.php. Bookings are non-refundable but can be passed to a friend.",
+  },
+  {
     id: "londoner",
     name: "The Londoner Brew Pub: Santa Is Coming",
     when: "Wed 16 Dec, 4pm to 6pm (BK Magazine lists a Santa event there on 6 Dec, so confirm the date)",

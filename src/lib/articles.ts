@@ -153,14 +153,15 @@ export const ARTICLES: Article[] = [
     ],
     headings: [
       { beforeParagraph: 1, text: "Santa visits coming up" },
-      { beforeParagraph: 3, text: "Santa plus a workshop, play day or fair" },
-      { beforeParagraph: 6, text: "Santa at the malls and by the river" },
-      { beforeParagraph: 8, text: "Santa at Christmas dinner" },
-      { beforeParagraph: 9, text: "Tips for visiting Santa with little ones" },
+      { beforeParagraph: 4, text: "Santa plus a workshop, play day or fair" },
+      { beforeParagraph: 7, text: "Santa at the malls and by the river" },
+      { beforeParagraph: 9, text: "Santa at Christmas dinner" },
+      { beforeParagraph: 10, text: "Tips for visiting Santa with little ones" },
     ],
     body: [
       "Santa keeps a busy schedule in Bangkok, and the choice runs from a free mall photo to a private visit with a gift and a snack. This guide lists the family Santa visits we have found for the rest of December 2026, taken from the organisers' own listings, with dates, prices and how to book. Where a venue has confirmed its visit to us, we say so. It sits alongside our full [Christmas in Bangkok with kids guide](/blog/christmas-in-bangkok-with-kids), which covers Christmas dinners, lights and markets. The map above pins the visits we have a confirmed address for, the list under it covers the rest, and you can add one we have missed with the form below.",
       "**Little Footsteps, Tuesday 22 December.** Santa Bill visits the Little Footsteps playgroup near Srinagarindra from 10am to 12pm. The Christmas Party Package is 800 baht for one child and two adults (extra adults 100 baht) and includes a Christmas snack box. Parents are asked to bring a small gift for their child. Spaces are limited, so message them on LINE (@fanyhou) or call 089 893 6988. One listing also mentions 15 December, so ask which dates are still open.",
+      "**Bumpsy Daisy, Monday 21 December.** Santa Bill visits Bumpsy Daisy from 2:30pm to 4:30pm at their new home on the 4th floor of Bravo BKK Mall on Petchburi Road. You book a 30-minute slot online, and each slot takes only six families, so there is time to chat with Santa and take photos. Book at [bumpsydaisy.com](https://www.bumpsydaisy.com/meet-santa-bill.php). Bookings are non-refundable but can be passed to a friend.",
       "**The Londoner Brew Pub, Wednesday 16 December.** A quieter, pub-style Santa visit from 4pm to 6pm on Pattanakarn Road. BK Magazine lists a Santa event at The Londoner on 6 December, so call to confirm the date. Bookings are by phone only (02 022 8025) or in person, and availability was very low when we checked, so call early.",
       "**Little Pea at theCommons Thonglor, Saturday 19 and Sunday 20 December.** A two-day winter event from 10am to 5pm with a Santa's Cottage for festive photos, a cocoa bar, a snowman and ornament workshop, a book swap, an art space and a holiday artisan market. There is a free holiday storytime at 2:30pm. Prices for the individual activities are not published, so check with Little Pea before you go. Registration was not required.",
       "**Kensington Learning Space Christmas workshop, 14 to 23 December.** A half-day workshop in Taling Chan for ages 1.5 to 3 and 4 to 9, with Christmas cooking, nature crafts, sensory play and a surprise from Santa. It is 2,900 baht per session with snacks, or 7,800 baht for three sessions and 12,500 baht for five. Register on LINE (@KLearningSpace). It also works as a half-day holiday option: see our [holiday camps](/camps) for longer ones.",
@@ -175,7 +176,7 @@ export const ARTICLES: Article[] = [
       {
         question: "Where can I meet Santa in Bangkok?",
         answer:
-          "In December 2026 you can meet Santa at private visits like Little Footsteps (22 December), workshops like Kensington Learning Space's (14 to 23 December), play-day events like Little Pea at theCommons Thonglor (19 and 20 December), Bambini Villa's Santa's Merry Town (24 to 27 December), and at malls including Siam Paragon and One Bangkok.",
+          "In December 2026 you can meet Santa at private visits like Little Footsteps (22 December) and Bumpsy Daisy (21 December), workshops like Kensington Learning Space's (14 to 23 December), play-day events like Little Pea at theCommons Thonglor (19 and 20 December), Bambini Villa's Santa's Merry Town (24 to 27 December), and at malls including Siam Paragon and One Bangkok.",
       },
       {
         question: "Is it free to see Santa in Bangkok?",
@@ -185,7 +186,7 @@ export const ARTICLES: Article[] = [
       {
         question: "Do I need to book to meet Santa in Bangkok?",
         answer:
-          "For most private visits, yes: Little Footsteps, Kensington Learning Space and The Londoner all need a booking. Bambini Villa's Merry Town (24 to 27 December) is walk-in only. One Bangkok's sessions need receipts or app points, so check how to join before you go.",
+          "For most private visits, yes: Little Footsteps, Bumpsy Daisy, Kensington Learning Space and The Londoner all need a booking. Bambini Villa's Merry Town (24 to 27 December) is walk-in only. One Bangkok's sessions need receipts or app points, so check how to join before you go.",
       },
       {
         question: "What is the best Santa visit for toddlers?",
