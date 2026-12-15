@@ -201,6 +201,69 @@ export const ARTICLES: Article[] = [
     ],
   },
   {
+    slug: "free-outdoor-christmas-movies-samyan-mitrtown",
+    title: "Free Outdoor Christmas Movies at Samyan Mitrtown, 21 to 25 December 2026",
+    category: "Activities",
+    date: "2026-12-15",
+    excerpt:
+      "Samyan Mitrtown is screening 10 Christmas films outdoors for free from 21 to 25 December, two a night. Here is the full schedule and which films suit which ages.",
+    metaDescription:
+      "Free outdoor Christmas movie nights at Samyan Mitrtown, 21 to 25 Dec 2026: full schedule of 10 films, which ones suit kids, free entry and how to get there.",
+    keywords: [
+      "free christmas movie bangkok",
+      "outdoor movie bangkok",
+      "samyan mitrtown christmas",
+      "christmas movies bangkok kids",
+      "christmas events bangkok 2026",
+      "free things to do bangkok christmas",
+    ],
+    headings: [
+      { beforeParagraph: 1, text: "The schedule" },
+      { beforeParagraph: 6, text: "Which films suit which ages" },
+      { beforeParagraph: 9, text: "Free entry and getting there" },
+    ],
+    body: [
+      "Samyan Mitrtown is turning the space outside the mall into an open-air cinema for Christmas week. There are 10 Christmas films over five nights, from Monday 21 to Friday 25 December 2026, two a night, and it is free. Time Out Bangkok [reported the programme](https://www.timeout.com/bangkok/news/outdoor-christmas-movie-121426) on 14 December, and this guide adds which films suit which ages. It sits alongside our [Christmas in Bangkok with kids guide](/blog/christmas-in-bangkok-with-kids).",
+      "**Monday 21 December.** A Christmas Story at 6pm to 8pm, then Deck the Halls at 8pm to 10pm.",
+      "**Tuesday 22 December.** The Muppet Christmas Carol at 6pm to 8pm, then The Family Stone at 8pm to 10pm.",
+      "**Wednesday 23 December.** The Smurfs: A Christmas Carol at 6pm to 8pm, then Elf at 8pm to 10pm.",
+      "**Thursday 24 December, Christmas Eve.** The Polar Express at 6pm to 8pm, then The Holiday at 8pm to 10pm.",
+      "**Friday 25 December, Christmas Day.** Home Alone at 6pm to 8pm, then Love Actually at 8pm to 10pm.",
+      "For younger children, the best picks are the early 6pm slots on Tuesday and Wednesday: The Muppet Christmas Carol and The Smurfs: A Christmas Carol. Both are easy to follow and gentle. The Polar Express on Christmas Eve is a good first big-screen Christmas film for children from around 6, though some younger ones find the train ride and the dark moments a little intense.",
+      "For children of about 7 and up, Elf on Wednesday and Home Alone on Christmas Day are the family favourites, and A Christmas Story on Monday suits slightly older children, who will enjoy its humour about a boy who wants one particular gift. These match the ages in the movie-night list in our Christmas guide, so you can plan the week around them.",
+      "The 8pm films are a different story. Deck the Halls is slapstick comedy for older children and teenagers, and The Family Stone, The Holiday and Love Actually are grown-up films that suit date nights better than family evenings. Time Out gives no age guidance for the programme, so check each film's rating and use your own judgment for your children. If you bring little ones, go for the 6pm screenings and be home for bedtime.",
+      "Entry is free for Samyan Mitrtown members, and anyone can show their membership or sign up for free. The screenings are in the Advent Calendar Zone outside Samyan Mitrtown, under the Christmas lights, and the nearest station is MRT Sam Yan (Exit 2). Time Out does not say whether you need to sign up for each night.",
+      "Samyan Mitrtown has not published details on seating, food or what happens if it rains that we could find, so we suggest checking with the mall before you go. As a general rule for outdoor screenings, bring a blanket or small cushions for the children, a light layer for the evening, and a snack. For more Christmas week ideas, see our [guide to meeting Santa in Bangkok](/blog/where-to-meet-santa-in-bangkok) and our [Christmas dinners and events list](/blog/christmas-in-bangkok-with-kids).",
+    ],
+    faq: [
+      {
+        question: "Are the Christmas movies at Samyan Mitrtown free?",
+        answer:
+          "Yes. Time Out Bangkok reports that the screenings are free for Samyan Mitrtown members, and you can show your membership or sign up for free. The page does not mention any ticket price.",
+      },
+      {
+        question: "What films are showing at Samyan Mitrtown?",
+        answer:
+          "Ten Christmas films from 21 to 25 December 2026: A Christmas Story, Deck the Halls, The Muppet Christmas Carol, The Family Stone, The Smurfs: A Christmas Carol, Elf, The Polar Express, The Holiday, Home Alone and Love Actually. See the schedule above for the day and time of each.",
+      },
+      {
+        question: "What time do the movies start?",
+        answer:
+          "Two films run each night: the first from 6pm to 8pm and the second from 8pm to 10pm. For young children, the 6pm films are the best choice.",
+      },
+      {
+        question: "Which Christmas movies are best for kids?",
+        answer:
+          "The 6pm films on Tuesday and Wednesday, The Muppet Christmas Carol and The Smurfs: A Christmas Carol, suit younger children. The Polar Express (Thursday), Elf (Wednesday at 8pm) and Home Alone (Friday) suit children of about 6 or 7 and up.",
+      },
+      {
+        question: "How do I get to Samyan Mitrtown?",
+        answer:
+          "Take the MRT to Sam Yan station and use Exit 2. The screenings are in the Advent Calendar Zone outside the mall.",
+      },
+    ],
+  },
+  {
     // Interactive page lives at src/app/blog/christmas-in-bangkok-with-kids/page.tsx
     slug: "christmas-in-bangkok-with-kids",
     title: "Christmas in Bangkok 2026 with Kids: Dinners, Santa and Lights",
