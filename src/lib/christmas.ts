@@ -479,8 +479,8 @@ export const EVENTS: FinderItem[] = [
     facets: { type: ["lights", "santa", "show"], when: SEASON },
     flags: ["free"],
     free: true,
-    badges: [{ text: "Santa gifts 24 and 25 Dec", tone: "santa" }, { text: "BTS Siam", tone: "plain" }],
-    blurb: "A castle and Christmas tree to explore, a sparkly cascade tunnel, and a projection-mapping and bubble show on the castle every Friday to Sunday evening.",
+    badges: [{ text: "Santa gifts 24 and 25 Dec, 1pm, 3pm, 5pm", tone: "santa" }, { text: "BTS Siam", tone: "plain" }],
+    blurb: "A castle and Christmas tree to explore, a sparkly cascade tunnel, and a projection-mapping and bubble show on the castle every Friday to Sunday evening. On 24 and 25 December Santa gives out gifts at 1pm, 3pm and 5pm.",
     start: `${Y}-11-11`, end: `${Y + 1}-01-11`,
   },
   {

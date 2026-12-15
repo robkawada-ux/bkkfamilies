@@ -65,8 +65,8 @@ export const SANTA_PINS: SantaPin[] = [
     lng: 100.5347,
     approx: false,
     status: "confirmed",
-    when: "24 and 25 Dec",
-    details: "Santa gives gifts to everyone, confirmed by Siam Paragon. The celebration runs 6 Nov to 10 Jan.",
+    when: "24 and 25 Dec, 1pm, 3pm and 5pm",
+    details: "Santa gives gifts to everyone at 1pm, 3pm and 5pm on both days, confirmed by Siam Paragon. The celebration runs 6 Nov to 10 Jan.",
   },
   {
     // Address and coordinates are from the hotel's own location page
