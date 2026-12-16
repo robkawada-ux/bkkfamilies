@@ -36,6 +36,7 @@ export default function ThFooter() {
             <h3 className="font-heading text-sm font-bold text-orange">ติดต่อเรา</h3>
             <ul className="mt-3 space-y-2 text-sm text-white/80">
               <li><Link href="/th/contact" className="font-semibold text-teal hover:text-white">หน้าติดต่อเรา</Link></li>
+              <li><Link href="/th/contact#advertise" className="hover:text-white">ลงโฆษณากับเรา</Link></li>
               <li>info@bkkfamilies.com</li>
               <li>
                 <a

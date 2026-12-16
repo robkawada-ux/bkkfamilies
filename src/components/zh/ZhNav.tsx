@@ -16,6 +16,7 @@ const LINKS = [
   { href: "/zh/activities", label: "亲子活动", cls: "bg-orange text-purple-dark", hover: "hover:brightness-105" },
   { href: "/zh/learning-support", label: "学习支持", cls: "bg-teal text-purple-dark", hover: "hover:brightness-105" },
   { href: "/zh/contact", label: "联系我们", cls: "bg-purple-dark text-white", hover: "hover:brightness-150" },
+  { href: "/zh/contact#advertise", label: "广告合作", cls: "bg-purple text-white", hover: "hover:brightness-110" },
 ] as const;
 
 export default function ZhNav({ thTwins }: { thTwins?: string[] }) {
@@ -93,7 +94,7 @@ export default function ZhNav({ thTwins }: { thTwins?: string[] }) {
       <nav
         id="zh-main-nav"
         aria-label="主导航"
-        className={`${open ? "grid" : "hidden"} grid-cols-2 border-b-[3px] border-white lg:grid lg:grid-cols-7`}
+        className={`${open ? "grid" : "hidden"} grid-cols-2 border-b-[3px] border-white lg:grid lg:grid-cols-8`}
       >
         {LINKS.map((l) => {
           const active = isActive(l.href);

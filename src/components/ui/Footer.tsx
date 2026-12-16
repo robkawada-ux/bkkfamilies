@@ -58,7 +58,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <Link href="/contact" className="font-semibold text-teal hover:text-white">
+                <Link href="/contact#advertise" className="font-semibold text-teal hover:text-white">
                   Advertising Opportunities →
                 </Link>
               </li>

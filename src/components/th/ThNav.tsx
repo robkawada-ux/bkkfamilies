@@ -16,6 +16,7 @@ const LINKS = [
   { href: "/th/activities", label: "กิจกรรมครอบครัว", cls: "bg-orange text-purple-dark", hover: "hover:brightness-105" },
   { href: "/th/learning-support", label: "สนับสนุนการเรียนรู้", cls: "bg-teal text-purple-dark", hover: "hover:brightness-105" },
   { href: "/th/contact", label: "ติดต่อเรา", cls: "bg-purple-dark text-white", hover: "hover:brightness-150" },
+  { href: "/th/contact#advertise", label: "ลงโฆษณากับเรา", cls: "bg-purple text-white", hover: "hover:brightness-110" },
 ] as const;
 
 const PILL = "rounded-full border-2 border-purple-dark px-3 py-1 text-sm font-bold";
@@ -79,7 +80,7 @@ export default function ThNav({ zhTwins }: { zhTwins?: string[] }) {
       <nav
         id="th-main-nav"
         aria-label="เมนูหลัก"
-        className={`${open ? "grid" : "hidden"} grid-cols-2 border-b-[3px] border-white lg:grid lg:grid-cols-7`}
+        className={`${open ? "grid" : "hidden"} grid-cols-2 border-b-[3px] border-white lg:grid lg:grid-cols-8`}
       >
         {LINKS.map((l) => {
           const active = isActive(l.href);
