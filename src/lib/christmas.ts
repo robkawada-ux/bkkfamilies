@@ -452,6 +452,19 @@ const SEASON = ["nov", "early", "mid", "xmas"];
 
 export const EVENTS: FinderItem[] = [
   {
+    name: "Meowy Christmas",
+    venue: "Siamese Cat Café, Bang Kaeo, near Mega Bangna",
+    when: "Sat 19 to Sun 27 Dec · weekdays 9am to 8pm, weekends 8am to 9pm",
+    facets: { type: ["play"], when: ["mid", "xmas"] },
+    flags: ["free"],
+    free: true,
+    confirmed: true,
+    badges: [{ text: "No ticket or booking", tone: "plain" }, { text: "Wish tree treats ฿25", tone: "plain" }],
+    blurb: "A small Christmas event at the café's rescue cat room. Families can take photos in a cat-safe Christmas corner, visit the cat room for free as usual, and pick a rescue cat from the wish tree to give a treat (฿25) or a toy. No ticket or booking needed.",
+    link: "/activities/siamese-cat-cafe-bang-kaeo",
+    start: `${CHRISTMAS_YEAR}-12-19`, end: `${CHRISTMAS_YEAR}-12-27`,
+  },
+  {
     name: "Disney The Magical Stars and the Christmas Village",
     venue: "CentralWorld, Ratchaprasong",
     when: "14 Nov to 6 Jan · Santa on December weekends",
