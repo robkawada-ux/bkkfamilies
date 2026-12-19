@@ -144,7 +144,16 @@ export const UNMAPPED_EVENTS: UnmappedEvent[] = [
 ];
 
 /** Family spottings Rob has approved. Newest first. */
-export const APPROVED_SIGHTINGS: SantaSighting[] = [];
+export const APPROVED_SIGHTINGS: SantaSighting[] = [
+  {
+    id: "mxu0ubdm",
+    place: "EmQuartier",
+    lat: 13.7320064,
+    lng: 100.5697214,
+    date: "2026-12-19",
+    note: "",
+  },
+];
 
 export const MAP_CENTER: [number, number] = [13.7367, 100.5532];
 export const MAP_ZOOM = 12;
