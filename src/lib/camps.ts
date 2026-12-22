@@ -1165,7 +1165,7 @@ export const CAMPS: Camp[] = [
     // Details sent by Carroll Prep (Thanyaporn Puengprasop) on 2 Dec 2026.
     // The school also mentioned a Winter Camp; no dates or prices yet.
     slug: "carroll-prep-christmas-overnight-camp",
-    name: "Carroll Prep Christmas Overnight Camp",
+    name: "Carroll Prep",
     area: "Chatuchak",
     mainVenue: "Carroll Prep, Bon Marché Market Park, Chatuchak",
     tagline: "One festive night at school for ages 3 to 12, Saturday 19 December",
@@ -1222,6 +1222,20 @@ export const CAMPS: Camp[] = [
         bookingUrl: "https://www.carrollprep.ac.th/christmas-overnight-camp/",
         note: "All the evening activities, including dinner and the campfire, with pick-up at 8.30pm.",
         lastVerified: "2026-12-02",
+      },
+      {
+        // Details sent by Carroll Prep (Thanyaporn Puengprasop) on 21 Dec 2026.
+        // No time or price published yet, so both are left out.
+        id: "carroll-kid-rave-2027",
+        programme: "Kid Rave",
+        window: "winter-2026",
+        startDate: "2027-01-09",
+        endDate: "2027-01-09",
+        dateStatus: "confirmed",
+        categories: ["multi-activity", "music-and-drama"],
+        format: "day",
+        note: "A one-day kids' party at the school with games, activities and music. Children of all ages and whole families are welcome. Time and price are not published yet: ask the school on LINE @carrollprep or 02 954 2168.",
+        lastVerified: "2026-12-22",
       },
     ],
   },

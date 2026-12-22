@@ -294,6 +294,7 @@ export const CAMPS_ZH: Record<string, CampZh> = {
     ],
     sessions: {
       "carroll-christmas-overnight-2026": { programme: "Christmas Overnight Camp 圣诞过夜营", hours: "周六17:00至周日7:00", note: "在学校住一晚，含晚餐和早餐。双人优惠：两名孩子合计4,200泰铢。" },
+      "carroll-kid-rave-2027": { programme: "Kid Rave 儿童派对", note: "学校举办的一日儿童派对，有游戏、活动和音乐，欢迎各年龄段的孩子和全家人参加。时间和价格尚未公布，请通过LINE @carrollprep 或电话 02 954 2168 向学校咨询。" },
       "carroll-christmas-evening-2026": { programme: "Christmas Camp 圣诞营（仅晚间）", hours: "17:00至20:30", note: "参加全部晚间活动，含晚餐和篝火，晚上8点半接走。" },
     },
   },

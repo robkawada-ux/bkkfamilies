@@ -318,6 +318,7 @@ export const CAMPS_TH: Record<string, CampTh> = {
     ],
     sessions: {
       "carroll-christmas-overnight-2026": { programme: "Christmas Overnight Camp", hours: "17:00 น. วันเสาร์ ถึง 7:00 น. วันอาทิตย์", note: "ค้างคืนที่โรงเรียนหนึ่งคืน รวมอาหารเย็นและอาหารเช้า โปรคู่ ฿4,200 สำหรับเด็กสองคน" },
+      "carroll-kid-rave-2027": { programme: "Kid Rave", note: "ปาร์ตี้เด็กหนึ่งวันที่โรงเรียน มีเกม กิจกรรม และดนตรี ต้อนรับเด็กทุกวัยและทั้งครอบครัว ยังไม่ได้เผยแพร่เวลาและราคา สอบถามโรงเรียนทาง LINE @carrollprep หรือโทร 02 954 2168" },
       "carroll-christmas-evening-2026": { programme: "Christmas Camp ช่วงค่ำอย่างเดียว", hours: "17:00 น. ถึง 20:30 น.", note: "ร่วมกิจกรรมช่วงค่ำทั้งหมด รวมอาหารเย็นและแคมป์ไฟ รับกลับ 20:30 น." },
     },
   },
