@@ -31,3 +31,6 @@ npm run dev
 Push to GitHub, then import the repo in Vercel — it auto-detects Next.js
 and deploys on every push to `main`. Add `bkkfamilies.com` as a custom
 domain in Vercel's project settings once you're ready to cut over DNS.
+
+Changes can also be pushed from a Claude cloud session (for example from a
+phone), with no local computer needed.
