@@ -1,4 +1,5 @@
 import Link from "next/link";
+import NewsletterSignup from "@/components/ui/NewsletterSignup";
 import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import { thMetadata } from "@/lib/i18n";
@@ -69,6 +70,7 @@ export default function ThHome() {
             </Link>
           ))}
         </div>
+        <NewsletterSignup edition="th" className="mt-10" />
         <p className="mt-10 max-w-2xl text-sm text-neutral-600">
           ฉบับภาษาไทยแปลจากต้นฉบับภาษาอังกฤษ หากข้อมูลไม่ตรงกัน ให้ยึดฉบับภาษาอังกฤษเป็นหลัก ส่วนสุขภาพและบทความยังมีเฉพาะภาษาอังกฤษ{" "}
           <Link href="/" lang="en" hrefLang="en" className="font-semibold text-purple underline">

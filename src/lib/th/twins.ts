@@ -19,6 +19,7 @@ export function thTwinPaths(): string[] {
     "/activities",
     "/learning-support",
     "/healthcare/emergency-numbers",
+    "/newsletter",
     ...Object.keys(SCHOOLS_TH).map((s) => `/schools/${s}`),
     ...Object.keys(PLAYGROUPS_TH).map((s) => `/playgroups/${s}`),
     ...Object.keys(CAMPS_TH).map((s) => `/camps/${s}`),
