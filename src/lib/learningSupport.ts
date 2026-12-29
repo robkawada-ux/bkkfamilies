@@ -1050,14 +1050,6 @@ export const PROVIDERS: Provider[] = [
     note: "Services are delivered in Thai and waiting times can be long. Bring a Thai-speaking friend or interpreter. Foreign nationals should call ahead to confirm eligibility and what documents to bring.",
     checked: "September 2026",
   },
-];
-
-/**
- * Ready but not published: HealthDeliver learning assessments (Dr Jay
- * Sirikietsoong). Held until HealthDeliver links back to BKK Families from its
- * website. To publish, move this entry into PROVIDERS above.
- */
-export const HELD_PROVIDERS: Provider[] = [
   {
     slug: "healthdeliver-learning-assessments",
     name: "HealthDeliver Learning Assessments (Dr Jay Sirikietsoong)",
@@ -1093,6 +1085,7 @@ export const HELD_PROVIDERS: Provider[] = [
     checked: "November 2026",
   },
 ];
+
 
 
 export const ALL_CATEGORIES: ProviderCategory[] = Array.from(
