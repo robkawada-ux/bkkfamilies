@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NewsletterSignup from "@/components/ui/NewsletterSignup";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ARTICLES, getArticle as getPublishedArticle } from "@/lib/articles";
@@ -370,6 +371,8 @@ export default async function ArticlePage({
           1669.
         </p>
       )}
+
+      <NewsletterSignup edition="en" className="mt-12" />
 
       <div className="mt-12 border-t border-black/10 pt-8">
         <Link href="/blog" className="text-sm font-semibold text-orange">

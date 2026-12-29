@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "../ui/Logo";
+import NewsletterSignup from "../ui/NewsletterSignup";
 
 export default function ThFooter() {
   return (
@@ -25,6 +26,7 @@ export default function ThFooter() {
               <li><Link href="/th/activities" className="hover:text-white">กิจกรรมครอบครัว</Link></li>
               <li><Link href="/th/learning-support" className="hover:text-white">สนับสนุนการเรียนรู้</Link></li>
               <li><Link href="/th/healthcare/emergency-numbers" className="hover:text-white">เบอร์โทรฉุกเฉิน</Link></li>
+              <li><Link href="/th/newsletter" className="hover:text-white">จดหมายข่าว</Link></li>
               <li>
                 <Link href="/" lang="en" hrefLang="en" className="hover:text-white">
                   English version
@@ -61,7 +63,8 @@ export default function ThFooter() {
             </ul>
           </div>
         </div>
-        <div className="mt-10 border-t border-white/10 pt-6 text-xs text-white/50">
+        <NewsletterSignup edition="th" variant="dark" className="mt-10" />
+        <div className="mt-6 border-t border-white/10 pt-6 text-xs text-white/50">
           © {new Date().getFullYear()} BKK Families สงวนลิขสิทธิ์
         </div>
       </div>

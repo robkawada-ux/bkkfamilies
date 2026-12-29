@@ -17,6 +17,7 @@ import { SCHOOLS } from "@/lib/schools";
 import { LOY_PATH, LOY_DAY, PLACES as LOY_PLACES } from "@/lib/loykrathong";
 import { TopBanner, SidebarSlot } from "@/components/ui/AdSlot";
 import { StatRoads, Roundabout } from "@/components/ui/Road";
+import NewsletterSignup from "@/components/ui/NewsletterSignup";
 
 // Re-render hourly so booked banners start and end on their dates.
 export const revalidate = 21600; // every 6 hours (was hourly; cut for Vercel CPU cost)
@@ -389,6 +390,11 @@ export default function HomePage() {
             </aside>
           </div>
         </div>
+      </section>
+
+      {/* NEWSLETTER */}
+      <section className="mx-auto max-w-4xl px-4 pt-4">
+        <NewsletterSignup edition="en" />
       </section>
 
       {/* ADVERTISE CTA */}

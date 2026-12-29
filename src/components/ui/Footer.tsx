@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
+import NewsletterSignup from "./NewsletterSignup";
 
 export default function Footer() {
   return (
@@ -29,6 +30,7 @@ export default function Footer() {
               <li><Link href="/healthcare" className="hover:text-white">Healthcare</Link></li>
               <li><Link href="/healthcare/emergency-numbers" className="hover:text-white">Emergency Numbers</Link></li>
               <li><Link href="/blog" className="hover:text-white">Blog</Link></li>
+              <li><Link href="/newsletter" className="hover:text-white">Newsletter</Link></li>
             </ul>
           </div>
           <div>
@@ -65,7 +67,8 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-10 rounded-xl bg-white/5 px-5 py-4 text-sm text-white/80">
+        <NewsletterSignup edition="en" variant="dark" className="mt-10" />
+        <div className="mt-6 rounded-xl bg-white/5 px-5 py-4 text-sm text-white/80">
           Also from us:{" "}
           <a href="https://www.phuketfamilies.com" className="font-semibold text-teal hover:text-white">
             Phuket Families
