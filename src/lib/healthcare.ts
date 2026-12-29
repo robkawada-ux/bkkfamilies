@@ -1152,11 +1152,11 @@ export function daysSinceVerified(iso: string, now: Date = new Date()): number {
 }
 
 /**
- * Shorter than the camps window. Camp dates are annual; a phone number or a
- * package price can change any week, and health content carries a higher
- * trust bar than a football camp.
+ * About seven months. We re-check entries by email before this point (around
+ * six months), so the public "due a check" warning only appears when we have
+ * tried and could not get a confirmation from the provider.
  */
-export const STALE_AFTER_DAYS = 60;
+export const STALE_AFTER_DAYS = 210;
 
 export function isStale(iso: string, now: Date = new Date()): boolean {
   return daysSinceVerified(iso, now) > STALE_AFTER_DAYS;
