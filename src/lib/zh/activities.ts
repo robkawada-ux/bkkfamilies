@@ -600,6 +600,18 @@ export const ACTIVITIES_ZH: Record<string, ActivityZh> = {
       "Mega Bangna": "2楼，近 HomePro",
     },
   },
+  "fred-astaire-dance-studios-bangkok": {
+    venue: "Kian Gwan III Building，8楼",
+    hours: "Hip Hop 每周六上午11点。Jazz、K-Pop 和 Popping 的时间请通过 LINE 询问。",
+    priceNote: "签六个月会员每月 5,000 泰铢，不签长期合约每月 6,500 泰铢。同一会员资格适用于所有儿童团体课。",
+    description:
+      "美国连锁舞蹈学校在曼谷新开的分校，位于 Wireless Road，为七至十二岁的孩子开设团体课。两大主打课程是 Hip Hop 和社交舞（标准舞和拉丁舞），另有 Jazz、K-Pop 和 Popping。孩子每进步一个阶段都会获得证书。",
+    worthKnowing:
+      "通过 LINE 询问课时和报名最快。大楼停车最多两小时免费。工作室也开设成人社交舞课，家长也可以一起上课。",
+    photoAlt:
+      "Fred Astaire Dance Studios Bangkok 海报：面向7至12岁儿童的 Hip Hop 和社交舞（标准舞和拉丁舞），另有 Jazz、K-Pop 和 Popping；六个月会员每月 5,000 泰铢，灵活会员每月 6,500 泰铢；免费停车两小时；LINE @FADSBANGKOK。",
+    photoCredit: "Fred Astaire Dance Studios Bangkok，经许可使用",
+  },
 };
 
 /** The English records that have a Chinese translation, in the English order. */

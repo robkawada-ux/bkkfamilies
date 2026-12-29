@@ -40,4 +40,13 @@ export const ACTIVITIES_TH_PART5: Record<string, ActivityTh> = {
     photoCredit: `Bricks 4 Kidz Thailand ใช้ด้วยความอนุญาต`,
     branchLocations: { "K Village": `สุขุมวิท 26 ชั้น 2`, "Central Ladprao": `ชั้น 10`, "The Crystal Ratchaphruek": `ชั้น 3`, "Mega Bangna": `ชั้น 2 ใกล้โฮมโปร` },
   },
+  "fred-astaire-dance-studios-bangkok": {
+    venue: `อาคารเกียนกวน 3 ชั้น 8`,
+    hours: `Hip Hop ทุกวันเสาร์ 11:00 น. ส่วน Jazz, K-Pop และ Popping สอบถามเวลาได้ทาง LINE`,
+    priceNote: `5,000 บาทต่อเดือนเมื่อสมัครสมาชิก 6 เดือน หรือ 6,500 บาทต่อเดือนแบบไม่ผูกมัดระยะยาว สมาชิกเดียวกันใช้ได้กับทุกคลาสกลุ่มสำหรับเด็ก`,
+    description: `สาขาใหม่ในกรุงเทพฯ ของโรงเรียนสอนเต้นเครือข่ายจากอเมริกา บนถนนวิทยุ เปิดคลาสกลุ่มสำหรับเด็กเจ็ดถึงสิบสองขวบ โปรแกรมหลักคือ Hip Hop และ Social Dancing (บอลรูมและละติน) และยังมี Jazz, K-Pop และ Popping เด็กๆ ได้รับใบประกาศเมื่อพัฒนาขึ้นในแต่ละระดับ`,
+    worthKnowing: `ทักทาง LINE เร็วที่สุดสำหรับสอบถามเวลาเรียนและจองคลาส จอดรถในอาคารฟรีสูงสุดสองชั่วโมง สตูดิโอยังสอนเต้นลีลาศสำหรับผู้ใหญ่ด้วย คุณพ่อคุณแม่จึงเรียนไปพร้อมกันได้`,
+    photoAlt: `โปสเตอร์ Fred Astaire Dance Studios Bangkok: คลาส Hip Hop และ Social Dancing (บอลรูมและละติน) สำหรับเด็ก 7 ถึง 12 ขวบ มี Jazz, K-Pop และ Popping ด้วย 5,000 บาทต่อเดือนสมาชิก 6 เดือน หรือ 6,500 บาทต่อเดือนแบบยืดหยุ่น จอดรถฟรีสองชั่วโมง LINE @FADSBANGKOK`,
+    photoCredit: `Fred Astaire Dance Studios Bangkok ใช้ด้วยความอนุญาต`,
+  },
 };

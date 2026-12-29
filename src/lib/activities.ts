@@ -1445,6 +1445,36 @@ export const ACTIVITIES: Activity[] = [
     sourceUrl: "",
     lastVerified: "2026-10-26",
   },
+  {
+    slug: "fred-astaire-dance-studios-bangkok",
+    name: "Fred Astaire Dance Studios Bangkok",
+    type: "Weekly class",
+    category: "Dance",
+    setting: "Indoor",
+    venue: "Kian Gwan III Building, 8th floor",
+    address: "152 Wireless Road, Lumphini, Pathum Wan, Bangkok 10330",
+    district: "Pathum Wan",
+    zone: "Central",
+    minAge: 7,
+    maxAge: 12,
+    hours: "Hip Hop on Saturdays at 11am. Jazz, K-Pop and Popping times on request, by LINE.",
+    price: { from: 5000, to: 6500, unit: "month", note: "5,000 baht a month with a six-month membership, or 6,500 baht a month with no long-term commitment. The same membership covers all the children's group classes." },
+    description:
+      "A new Bangkok branch of the American dance school chain, on Wireless Road, teaching group classes for seven to twelve year olds. The two main programmes are Hip Hop and Social Dancing (ballroom and Latin), with Jazz, K-Pop and Popping also on offer. Children get certificates as they progress.",
+    worthKnowing:
+      "LINE is the quickest way to ask about class times and book. Parking in the building is free for up to two hours. The studio also teaches social dancing for adults, so parents can take a class too.",
+    photo: "/images/activities/fred-astaire-bangkok-kids-dance.jpg",
+    photoAlt: "Fred Astaire Dance Studios Bangkok poster: children's Hip Hop and Social Dancing (ballroom and Latin) for ages 7 to 12, also Jazz, K-Pop and Popping, 5,000 baht a month on a six-month membership or 6,500 baht a month flexible, two hours' free parking, LINE @FADSBANGKOK.",
+    photoCredit: "Fred Astaire Dance Studios Bangkok, used with permission",
+    website: "https://www.fredastaire.com/bangkok-wireless-rd/",
+    phone: "095 397 7840",
+    lineId: "@FADSBANGKOK",
+    email: "bangkokwirelessrd@fredastaire.com",
+    status: "confirmed",
+    confirmedByOperator: true,
+    sourceUrl: "",
+    lastVerified: "2026-12-29",
+  },
 ];
 
 // ------------------------------------------------------------------ helpers
