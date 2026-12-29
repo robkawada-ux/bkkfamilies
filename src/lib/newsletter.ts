@@ -11,10 +11,11 @@
 // 1,000 contacts.
 //
 // Vercel environment (project "bkkfamilies"):
-//   RESEND_API_KEY              already set (Santa spotting)
+//   RESEND_NEWSLETTER_KEY       Resend key with Full access (the Santa map's RESEND_API_KEY
+//                               is sending-only and can't add contacts)
 //   NEWSLETTER_SECRET           any long random string; signs confirmation links
-//   RESEND_SEGMENT_EN           Resend segment id for the English edition
-//   RESEND_SEGMENT_TH           Resend segment id for the Thai edition
+//   RESEND_SEGMENT_EN           d8518e0e-bba9-44df-89e0-db6bd712fc3a ("BKK Families newsletter EN")
+//   RESEND_SEGMENT_TH           c5521319-5fb2-4ca6-b8e6-91a76c78cf43 ("BKK Families newsletter TH")
 //   NEWSLETTER_FROM             optional, default "BKK Families <news@bkkfamilies.com>"
 //                               (bkkfamilies.com must be verified in Resend)
 import { createHmac, timingSafeEqual } from "node:crypto";
@@ -126,8 +127,9 @@ export function confirmEmail(p: Omit<Pending, "exp">, link: string): { subject: 
 }
 
 async function resend(path: string, init: { method: string; body?: unknown }): Promise<Response> {
-  const key = process.env.RESEND_API_KEY;
-  if (!key) throw new Error("RESEND_API_KEY is not set");
+  // Its own full-access key (contacts need more than the Santa map's sending-only key).
+  const key = process.env.RESEND_NEWSLETTER_KEY || process.env.RESEND_API_KEY;
+  if (!key) throw new Error("RESEND_NEWSLETTER_KEY is not set");
   return fetch(`https://api.resend.com${path}`, {
     method: init.method,
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
