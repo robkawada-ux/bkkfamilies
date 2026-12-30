@@ -26,7 +26,7 @@ export const KIDS_DAY_YEAR = 2027;
 export const LAST_YEAR = 2026;
 /** Children's Day itself, Bangkok time (second Saturday of January). */
 export const KIDS_DAY = "2027-01-09";
-export const CHECKED = "2026-12-26";
+export const CHECKED = "2026-12-30";
 
 export const KIDS_DAY_IMG_DIR = `/images/articles/${KIDS_DAY_SLUG}`;
 export const KIDS_DAY_SHARE_IMAGE = `${KIDS_DAY_IMG_DIR}/childrens-day-in-bangkok-2027-family-guide.jpg`;
@@ -168,6 +168,35 @@ export const PLACES: FinderItem[] = [
     end: "2027-01-10",
   },
   {
+    name: "World Playground and free LEGO cups",
+    venue: "Siam Paragon, Pathum Wan",
+    when: "All of January · Children's Day extras on Sat 9 Jan",
+    facets: { area: ["centre"], kind: ["mall"] },
+    flags: ["y2027", "indoor"],
+    level: 3,
+    confirmed: true,
+    badges: [NEWS, { text: "500 free LEGO cups on the 9th", tone: "free" }],
+    blurb:
+      "Siam Paragon runs its World Playground through January, according to The Bangkok Insight (29 Dec 2026). LEGO Kid's Day fills the Fashion Hall on level 1 from 7 to 13 January with building stations, a giant brick and an AI minifigure studio, and 500 free LEGO cups go out on the 9th. There is free live music on Children's Day, a Keroro mascot visit, an electric kids' motorbike rally at Park Paragon (7 to 10 January) and a fitness challenge for ages 6 to 17 in NEX Hall (8 to 10 January, registration needed). A stamp passport earns prizes. Most prices were not published, and the gift card offers need a minimum spend.",
+    start: "2027-01-07",
+    end: "2027-01-13",
+  },
+  {
+    name: "Kidult play and craft market",
+    venue: "Museum Siam, Rattanakosin",
+    when: "Fri 8 to Sun 10 Jan · 3pm to 9pm, from 10am on Sat 9",
+    facets: { area: ["dusit"], kind: ["learning"] },
+    flags: ["y2027", "free"],
+    level: 2,
+    free: true,
+    confirmed: true,
+    badges: [NEWS, { text: "Free", tone: "free" }],
+    blurb:
+      "Kidult 2027 fills the plaza in front of Museum Siam with a playground, art and craft activities, and stalls of toys, trinkets and goods from small sellers, according to Time Out Bangkok (15 Dec 2026). Entry is free and it is open to all ages. It runs 3pm to 9pm, but on Children's Day it opens at 10am. Outdoors and close to MRT Sanam Chai.",
+    start: "2027-01-08",
+    end: "2027-01-10",
+  },
+  {
     name: "Games at the Children's Discovery Museum",
     venue: "Bangkok Children's Discovery Museum, Chatuchak",
     when: "Sat 10 Jan · 8am or 9am to 4pm",
@@ -234,7 +263,7 @@ export const PLACES: FinderItem[] = [
 export const NOT_YET = [
   "The Ministry of Education, which has said its 2027 programme will focus on AI, coding and robotics, but has not named a venue",
   "The Army and the Navy",
-  "Siam Paragon, ICONSIAM, the EM District malls and Mega Bangna, which ran programmes in 2025",
+  "ICONSIAM, the EM District malls and Mega Bangna, which ran programmes in 2025",
   "One Bangkok, the Children's Discovery Museum, the Thai Red Cross, the Royal Thai Mint and the National Science Museum, listed above with their 2026 programmes",
   "Zoos: in 2026 six zoos run by the Zoological Park Organization gave children free entry, but none is in Bangkok. The nearest was Khao Kheow Open Zoo in Chon Buri, for children 135cm or shorter",
 ];

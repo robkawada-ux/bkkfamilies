@@ -294,13 +294,14 @@ export const ARTICLES: Article[] = [
     title: "Children's Day 2027 in Bangkok with Kids: Where to Go",
     category: "Activities",
     date: "2026-12-26",
+    updated: "2026-12-30",
     customPage: true,
     pin: { order: 1, until: "2027-01-10" },
     heroImage: "/images/articles/childrens-day-in-bangkok-with-kids/childrens-day-in-bangkok-2027-family-guide.jpg",
     excerpt:
       "Where to take the kids on Children's Day, Saturday 9 January 2027: the Prime Minister's chair, Air Force flying displays, free play zones and mall programmes, with times, rules and crowd levels.",
     metaDescription:
-      "Children's Day 2027 in Bangkok is Saturday 9 January. 11 places to go with kids, from the Prime Minister's chair to Air Force flying displays, with times, rules and crowd levels.",
+      "Children's Day 2027 in Bangkok is Saturday 9 January. 13 places to go with kids, from the Prime Minister's chair to Air Force flying displays, with times, rules and crowd levels.",
     keywords: [
       "children's day bangkok",
       "children's day 2027 bangkok",
@@ -309,7 +310,7 @@ export const ARTICLES: Article[] = [
       "children's day events bangkok",
     ],
     body: [
-      "Children's Day 2027 in Thailand is Saturday 9 January. Our guide lists the places in Bangkok that run something for children, from the Prime Minister's chair at Government House to the Air Force flying displays at Don Mueang, with times, rules and crowd levels. Six venues have announced their 2027 programmes so far, and we label the rest with what ran in 2026 and update the guide as they confirm.",
+      "Children's Day 2027 in Thailand is Saturday 9 January. Our guide lists the places in Bangkok that run something for children, from the Prime Minister's chair at Government House to the Air Force flying displays at Don Mueang, with times, rules and crowd levels. Eight venues have announced their 2027 programmes so far, and we label the rest with what ran in 2026 and update the guide as they confirm.",
     ],
   },
   {
