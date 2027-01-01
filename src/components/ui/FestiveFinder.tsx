@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { FinderGroup, FinderItem, FinderMeter, FinderToggle, MeterIcon } from "@/lib/festive";
 
-type Theme = "christmas" | "nye" | "loy" | "cny";
+type Theme = "christmas" | "nye" | "loy" | "cny" | "kids";
 
 // Full class strings so Tailwind keeps them.
 const THEMES = {
@@ -54,6 +54,18 @@ const THEMES = {
     on: "#d9a21b",
     hi: "#c4202e",
     off: "#f0dcd6",
+  },
+  kids: {
+    panel: "border-[#0b4f6c]/15 bg-[#eef7fa]",
+    groupLabel: "text-[#0b4f6c]",
+    chipOn: "border-[#0b4f6c] bg-[#0b4f6c] text-white",
+    chipOff: "border-[#0b4f6c]/20 bg-white text-[#0b4f6c] hover:border-[#f25f5c]",
+    title: "text-[#0b4f6c]",
+    whenPill: "bg-[#eef7fa] text-[#0b4f6c]",
+    link: "text-[#d9483f]",
+    on: "#f7b32b",
+    hi: "#f25f5c",
+    off: "#dbe9ee",
   },
 } as const;
 
