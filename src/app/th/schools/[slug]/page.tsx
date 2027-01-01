@@ -385,6 +385,11 @@ export default async function SchoolPageTh({
             </a>
           )}
         </div>
+        {school.website && (
+          <p className="mt-3 text-sm text-neutral-500">
+            หากติดต่อโรงเรียน ช่วยบอกทางโรงเรียนด้วยว่ารู้จักจาก BKK Families
+          </p>
+        )}
 
         <p className="mt-10 rounded-xl bg-purple-50 p-4 text-xs leading-relaxed text-neutral-600">
           {COMMON_TH.translationNote}{" "}

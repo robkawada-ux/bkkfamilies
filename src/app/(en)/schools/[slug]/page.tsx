@@ -420,6 +420,11 @@ export default async function SchoolPage({
           </a>
         )}
       </div>
+      {school.website && (
+        <p className="mt-3 text-sm text-neutral-500">
+          Contacting this school? Please mention you found them on BKK Families.
+        </p>
+      )}
 
       <div className="mt-12 flex flex-wrap gap-x-6 gap-y-2 border-t border-black/10 pt-8">
         <Link href="/schools" className="text-sm font-semibold text-orange">

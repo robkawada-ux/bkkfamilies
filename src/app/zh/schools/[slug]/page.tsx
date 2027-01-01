@@ -380,6 +380,11 @@ export default async function SchoolPageZh({
             </a>
           )}
         </div>
+        {school.website && (
+          <p className="mt-3 text-sm text-neutral-500">
+            联系学校时，请告诉学校您是通过 BKK Families 了解到他们的。
+          </p>
+        )}
 
         <p className="mt-10 rounded-xl bg-purple-50 p-4 text-xs leading-relaxed text-neutral-600">
           {COMMON_ZH.translationNote}{" "}
