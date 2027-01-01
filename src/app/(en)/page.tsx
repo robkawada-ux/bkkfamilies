@@ -84,8 +84,9 @@ export default function HomePage() {
   const thanksSleeps = daysUntil(THANKS_DAY);
   const christmas =
     !loy && !thanksgiving && inWindow(XMAS_FROM, XMAS_UNTIL) && Date.now() < Date.parse(XMAS_BOX_OFF);
-  // Both boxes run together now: NYE shows alongside Christmas (Rob, 24 Nov 2026).
-  const newYear = !loy && !thanksgiving && inWindow(XMAS_FROM, NYE_UNTIL);
+  // Both boxes ran together: NYE alongside Christmas (Rob, 24 Nov 2026).
+  // NYE box switched off on 1 Jan 2027 (Rob).
+  const newYear = false && !loy && !thanksgiving && inWindow(XMAS_FROM, NYE_UNTIL);
   const seasonal = loy || thanksgiving || christmas || newYear;
   const xmasSleeps = daysUntil(`${CHRISTMAS_YEAR}-12-25`);
   const nyeSleeps = daysUntil(`${NYE_YEAR}-12-31`);
